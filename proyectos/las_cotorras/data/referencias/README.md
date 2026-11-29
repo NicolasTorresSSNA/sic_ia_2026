@@ -1,6 +1,6 @@
 # data/referencias
 
-Esta carpeta guarda archivos de terceros o derivados de ellos que necesitan los notebooks 01b, 05 y 06: las listas de etiquetas de los modelos base y el filtro geográfico de Chile ya calculado. Aquí se publica solo el **filtro geográfico** (`geo_chile_v24.csv`, `geo_chile_v3.csv`, `grilla_chile.csv` y el script `calcular_geo_chile.py`, unos 2,3 MB), porque el notebook 01b lo lee directamente y no lo puede regenerar. Las etiquetas de los modelos base no se suben: no son nuestras (cada una tiene su propia licencia), pesan unos 22 MB y el notebook 01b las vuelve a bajar.
+Esta carpeta guarda archivos de terceros o derivados de ellos que necesitan los notebooks 01b, 05 y 06: las listas de etiquetas de los modelos base y el filtro geográfico de Chile ya calculado. Aquí se publica solo el **filtro geográfico** (`geo_chile_v24.csv`, `geo_chile_v3.csv`, `grilla_chile.csv`, `lista_chile_birdnet24.csv` y el script `calcular_geo_chile.py`, unos 2,5 MB), porque los notebooks 01b, 05 y 06 lo leen directamente y ninguno lo regenera. Las etiquetas de los modelos base no se suben: no son nuestras (cada una tiene su propia licencia), pesan unos 22 MB y el notebook 01b las vuelve a bajar.
 
 ## Etiquetas de los modelos (las baja el notebook 01b)
 
@@ -19,10 +19,10 @@ Para recuperarlas basta con correr la celda de descargas del notebook `01b_lista
 |---|---|
 | `geo_chile_v24.csv`, `geo_chile_v3.csv` (**publicados**) | Para cada especie, el puntaje máximo de presencia y la fracción de celdas de Chile donde supera el umbral 0,03, según el geomodelo de BirdNET 2.4 y el de BirdNET+ V3.0.4 (las 48 semanas del año). Es el "filtro Chile" de M0 y M1 |
 | `grilla_chile.csv` (**publicado**) | Grilla de puntos cada 0,25° sobre Chile continental e islas oceánicas |
-| `lista_chile_birdnet24.csv` | Las 752 clases que el filtro de 2.4 espera en Chile, con nombre en español, código eBird y macrozona, sin cruzar con Xeno-canto |
+| `lista_chile_birdnet24.csv` (**publicado**) | Las 752 clases que el filtro de 2.4 espera en Chile, con nombre en español, código eBird y macrozona, sin cruzar con Xeno-canto |
 | `calcular_geo_chile.py` (**publicado**) | Script que arma la grilla y calcula los puntajes de los dos geomodelos en cada punto y semana |
 
-El notebook 01b no recalcula el filtro: lee `geo_chile_v24.csv` y `geo_chile_v3.csv` y solo revisa que existan; por eso van publicados. `lista_chile_birdnet24.csv`, que usan los notebooks 05 y 06, no se sube. Para recalcular el filtro desde cero:
+El notebook 01b no recalcula el filtro: lee `geo_chile_v24.csv` y `geo_chile_v3.csv` y solo revisa que existan, y los notebooks 05 y 06 leen además `lista_chile_birdnet24.csv`; por eso van publicados. Para recalcular el filtro desde cero:
 
 1. Correr la celda de descargas del notebook 01b, que deja aquí `v24_labels.txt` y `v3_geo_labels.txt`.
 2. Bajar a esta carpeta el geomodelo de 2.4 ([`BirdNET_GLOBAL_6K_V2.4_MData_Model_V2_FP16.tflite`](https://github.com/birdnet-team/BirdNET-Analyzer/tree/v1.5.1/birdnet_analyzer/checkpoints/V2.4), renombrado `meta_v24.tflite`) y el de V3.0.4 ([`BirdNET+_Geomodel_V3.0.4_Global_14K_FP32.onnx`](https://github.com/birdnet-team/geomodel/releases/tag/v3.0.4), renombrado `geo3.onnx`).

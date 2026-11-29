@@ -13,6 +13,7 @@ data/referencias/*
 !data/referencias/geo_chile_v24.csv
 !data/referencias/geo_chile_v3.csv
 !data/referencias/grilla_chile.csv
+!data/referencias/lista_chile_birdnet24.csv
 data/metadata/mundo/
 modelos/base/
 predicciones/
