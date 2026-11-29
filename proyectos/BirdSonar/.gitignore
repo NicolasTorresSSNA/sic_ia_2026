@@ -1,0 +1,30 @@
+# Secretos: la API key de Xeno-canto va en una variable de entorno o en .env
+.env
+*.env
+
+# Datos pesados que viven fuera del repositorio (ver los README de cada carpeta)
+audio/
+data/embeddings/**/*.npz
+data/embeddings/**/*.npy
+data/embeddings/**/*.csv
+data/referencias/*
+!data/referencias/README.md
+!data/referencias/calcular_geo_chile.py
+!data/referencias/geo_chile_v24.csv
+!data/referencias/geo_chile_v3.csv
+!data/referencias/grilla_chile.csv
+data/metadata/mundo/
+modelos/base/
+predicciones/
+*.mp3
+*.wav
+*.onnx
+*.tflite
+
+# Restos de Jupyter, Python y Google Drive
+.ipynb_checkpoints/
+__pycache__/
+desktop.ini
+*.lnk
+*.gsheet
+.vscode/

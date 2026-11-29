@@ -1,0 +1,31 @@
+{
+ "validacion": {
+  "top1": 0.8626,
+  "top3": 0.9368,
+  "f1_macro": 0.8702
+ },
+ "no_vista": {
+  "grabaciones": 145,
+  "especies": 27,
+  "top1": 0.8138,
+  "top3": 0.931,
+  "f1_macro": 0.8605,
+  "sin_clase_en_modelo": 0
+ },
+ "completa": {
+  "grabaciones": 555,
+  "especies": 70,
+  "top1": 0.8126,
+  "top3": 0.9135,
+  "f1_macro": 0.8144,
+  "sin_clase_en_modelo": 3
+ },
+ "todas": {
+  "grabaciones": 655,
+  "especies": 139,
+  "top1": 0.7725,
+  "top3": 0.8824,
+  "f1_macro": 0.6459,
+  "sin_clase_en_modelo": 17
+ }
+}

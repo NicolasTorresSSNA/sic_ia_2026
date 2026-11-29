@@ -1,0 +1,13 @@
+{
+  "grabaciones": 20,
+  "ventanas": 121,
+  "top1_igual_ventanas": 1.0,
+  "dif_max_logit": 0.0039,
+  "dif_media_logit": 0.00032,
+  "corr_logits_min": 1.0,
+  "coseno_emb_min": 1.0,
+  "modelo_oficial": "google/bird-vocalization-classifier/tensorFlow2/perch_v2_cpu",
+  "tensorflow": "2.21.0",
+  "onnx": "justinchuby/Perch-onnx @ da88bf8 (onnxruntime 1.31, Python 3.14)",
+  "conclusion": "ONNX equivalente al oficial"
+}

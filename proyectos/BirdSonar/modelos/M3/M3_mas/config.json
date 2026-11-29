@@ -1,0 +1,23 @@
+{
+ "experimento": "M3",
+ "variante": "M3+",
+ "fecha": "2026-11-29 00:30",
+ "base": "BirdNET 2.4 (embeddings de 1024 del notebook 03)",
+ "manifiesto": "manifest_descarga.csv (división 26 nov)",
+ "datos_entrenamiento": "entrenamiento de Chile + sintéticos del notebook 08 (manifest_sinteticos.csv)",
+ "proporcion_A": "1:3",
+ "proporcion_B": "1:9",
+ "sinteticos_usados": 3678,
+ "sinteticos_descartados_en_escucha": 25,
+ "clases": 144,
+ "configuracion": {
+  "lam": 0.1,
+  "ventanas": "todas",
+  "epocas": 9,
+  "optimizador": "Adam, lr 1e-3, lote 1024",
+  "inicio": "capa de salida de 2.4"
+ },
+ "seleccion": "validación chilena (completa), F1 macro y luego top-1",
+ "agregacion": "media",
+ "semilla": 2026
+}

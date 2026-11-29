@@ -1,0 +1,32 @@
+{
+  "experimento": "M0",
+  "elegido": "v3_filtro_chile",
+  "mejor_generalista": "v3",
+  "agregacion": {
+    "v3_filtro_chile, v3_lista_m1": "media",
+    "v3, perch2": "media"
+  },
+  "frecuencia_hz": 32000,
+  "modelos": {
+    "v3": {
+      "nombre": "BirdNET+ V3.0.1 (ONNX FP32)",
+      "ventana_s": "3",
+      "activacion": "ninguna",
+      "url": "https://zenodo.org/records/24362980/files/BirdNET+_V3.0_Global_12K_FP32.onnx",
+      "sha256": "1486452fd754cbddca267f1ef6f15bd244178f117fd1461a4fbc0b14a8dca223"
+    },
+    "perch2": {
+      "nombre": "Perch 2.0 (ONNX, justinchuby/Perch-onnx @ da88bf8)",
+      "ventana_s": "5",
+      "activacion": "softmax",
+      "url": "https://huggingface.co/justinchuby/Perch-onnx/resolve/da88bf8c37c0b3068fc706fe509f633b9fbd28c1/perch_v2.onnx",
+      "sha256": "bf0c8467a924cb074663970ca4a0ab1e143602121930209657d0dff5d5cefa1f"
+    }
+  },
+  "filtro": {
+    "v3_filtro_chile": "geomodelo V3.0.4 >= 0,03 en la grilla de Chile (839 clases)",
+    "v3_lista_m1": "lista Chile de 2.4 traducida a V3.0 (750 clases)",
+    "v3, perch2": "ninguno (generalistas, sin geomodelo)"
+  },
+  "division": "manifest_descarga.csv (26 nov, por grabador, 70/15/15 en minutos)"
+}

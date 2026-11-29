@@ -1,0 +1,309 @@
+﻿xc_sci,nombre_es,v24_label,v24_metodo,renombrada_2.4,v3_sci,v3_code,v3_metodo,comparte_clase_2.4,comparte_clase_v3,v3_en_acustico,perch_label,perch_metodo
+Accipiter chilensis,Gavilán Chileno,Accipiter bicolor_Bicolored Hawk,especie_madre,False,Astur chilensis,bichaw4,manual,,,True,Astur chilensis,nombre_v3
+Aeronautes andecolus,Vencejo Andino,Aeronautes andecolus_Andean Swift,nombre,False,Aeronautes andecolus,andswi1,nombre,,,True,Aeronautes andecolus,nombre
+Agelasticus thilius,Varillero Aliamarillo,Agelasticus thilius_Yellow-winged Blackbird,nombre,False,Agelasticus thilius,yewbla2,nombre,,,True,Agelasticus thilius,nombre
+Agriornis albicauda,Gaucho Andino,,no_existe_en_2.4,False,Agriornis albicauda,wtstyr1,nombre,,,True,Agriornis albicauda,nombre
+Agriornis lividus,Gaucho Grande,,no_existe_en_2.4,False,Agriornis lividus,gresht1,nombre,,,True,Agriornis lividus,nombre
+Agriornis montanus,Gaucho Serrano,Agriornis montanus_Black-billed Shrike-Tyrant,nombre,False,Agriornis montanus,bkbsht1,nombre,,,True,Agriornis montanus,nombre
+Anairetes fernandezianus,Cachudito de las Juan Fernández,,no_existe_en_2.4,False,Anairetes fernandezianus,jfttyr1,nombre,,,True,Anairetes fernandezianus,nombre
+Anairetes flavirostris,Cachudito Piquiamarillo,Anairetes flavirostris_Yellow-billed Tit-Tyrant,nombre,False,Anairetes flavirostris,ybttyr1,nombre,,,True,Anairetes flavirostris,nombre
+Anairetes parulus,Cachudito Piquinegro,Anairetes parulus_Tufted Tit-Tyrant,nombre,False,Anairetes parulus,tuttyr1,nombre,,,True,Anairetes parulus,nombre
+Anairetes reguloides,Cachudito Crestiblanco,Anairetes reguloides_Pied-crested Tit-Tyrant,nombre,False,Anairetes reguloides,pcttyr1,nombre,,,True,Anairetes reguloides,nombre
+Anas bahamensis,Ánade Gargantillo,,no_existe_en_2.4,False,Anas bahamensis,whcpin,nombre,,,True,Anas bahamensis,nombre
+Anas flavirostris,Cerceta Barcina,Anas flavirostris_Yellow-billed Teal,nombre,False,Anas flavirostris,yebtea1,nombre,,,True,Anas flavirostris,nombre
+Anas georgica,Ánade Maicero,Anas georgica_Yellow-billed Pintail,nombre,False,Anas georgica,yebpin1,nombre,,,True,Anas georgica,nombre
+Anthus correndera,Bisbita Correndera,Anthus correndera_Correndera Pipit,nombre,False,Anthus correndera,corpip1,nombre,,,True,Anthus correndera,nombre
+Anthus hellmayri,Bisbita Pálido,Anthus hellmayri_Hellmayr's Pipit,nombre,False,Anthus hellmayri,helpip1,nombre,,,True,Anthus hellmayri,nombre
+Aphrastura spinicauda,Rayadito Común,Aphrastura spinicauda_Thorn-tailed Rayadito,nombre,False,Aphrastura spinicauda,thtray1,nombre,,,True,Aphrastura spinicauda,nombre
+Aptenodytes patagonicus,Pingüino Rey,Aptenodytes patagonicus_King Penguin,nombre,False,Aptenodytes patagonicus,kinpen1,nombre,,,True,Aptenodytes patagonicus,nombre
+Ardea alba,Garceta Grande,Ardea alba_Great Egret,nombre,False,Ardea alba,greegr,nombre,,,True,Ardea alba,nombre
+Ardea cocoi,Garza Cuca,Ardea cocoi_Cocoi Heron,nombre,False,Ardea cocoi,cocher1,nombre,,,True,Ardea cocoi,nombre
+Ardenna creatopus,Pardela Patirrosa,Ardenna creatopus_Pink-footed Shearwater,nombre,False,Ardenna creatopus,pifshe,nombre,,,True,Ardenna creatopus,nombre
+Ardenna grisea,Pardela Sombría,Ardenna grisea_Sooty Shearwater,nombre,False,Ardenna grisea,sooshe,nombre,,,True,Ardenna grisea,nombre
+Asio flammeus,Búho Campestre,Asio flammeus_Short-eared Owl,nombre,False,Asio flammeus,sheowl,nombre,,,True,Asio flammeus,nombre
+Asthenes anthoides,Canastero Austral,Asthenes anthoides_Austral Canastero,nombre,False,Asthenes anthoides,auscan1,nombre,,,True,Asthenes anthoides,nombre
+Asthenes arequipae,Canastero de Arequipa,Asthenes dorbignyi_Creamy-breasted Canastero,especie_madre,False,Asthenes arequipae,crbcan4,nombre,,,True,Asthenes dorbignyi,nombre_2.4
+Asthenes modesta,Canastero Pálido,Asthenes modesta_Cordilleran Canastero,nombre,False,Asthenes modesta,corcan1,nombre,,,True,Asthenes modesta,nombre
+Asthenes pudibunda,Piscuiz Peruano,Asthenes pudibunda_Canyon Canastero,nombre,False,Asthenes pudibunda,cancan1,nombre,,,True,Asthenes pudibunda,nombre
+Asthenes pyrrholeuca,Canastero Coludo,Asthenes pyrrholeuca_Sharp-billed Canastero,nombre,False,Asthenes pyrrholeuca,shbcan2,nombre,,,True,Asthenes pyrrholeuca,nombre
+Athene cunicularia,Mochuelo de Madriguera,Athene cunicularia_Burrowing Owl,nombre,False,Athene cunicularia,burowl,nombre,,,True,Athene cunicularia,nombre
+Attagis gayi,Agachona Grande,Attagis gayi_Rufous-bellied Seedsnipe,nombre,False,Attagis gayi,rubsee2,nombre,,,True,Attagis gayi,nombre
+Attagis malouinus,Agachona Patagona,,no_existe_en_2.4,False,Attagis malouinus,whbsee2,nombre,,,True,Attagis malouinus,nombre
+Bubo magellanicus,Búho Magallánico,Bubo virginianus_Great Horned Owl,especie_madre,False,Bubo magellanicus,grhowl2,nombre,,,True,Bubo magellanicus,nombre
+Bubulcus ibis,Garcilla Bueyera Occidental,Bubulcus ibis_Cattle Egret,nombre,False,Ardea ibis,categr1,manual,,,True,Ardea ibis,nombre_v3
+Buteo albigula,Busardo Gorjiblanco,Buteo albigula_White-throated Hawk,nombre,False,Buteo albigula,whthaw1,nombre,,,True,Buteo albigula,nombre
+Buteo ventralis,Busardo Patagón,,no_existe_en_2.4,False,Buteo ventralis,ruthaw1,nombre,,,True,Buteo ventralis,nombre
+Calidris alba,Correlimos Tridáctilo,Calidris alba_Sanderling,nombre,False,Calidris alba,sander,nombre,,,True,Calidris alba,nombre
+Calidris bairdii,Correlimos de Baird,Calidris bairdii_Baird's Sandpiper,nombre,False,Calidris bairdii,baisan,nombre,,,True,Calidris bairdii,nombre
+Calidris fuscicollis,Correlimos Culiblanco,Calidris fuscicollis_White-rumped Sandpiper,nombre,False,Calidris fuscicollis,whrsan,nombre,,,True,Calidris fuscicollis,nombre
+Calidris pusilla,Correlimos Semipalmeado,Calidris pusilla_Semipalmated Sandpiper,nombre,False,Calidris pusilla,semsan,nombre,,,True,Calidris pusilla,nombre
+Callipepla californica,Colín de California,Callipepla californica_California Quail,nombre,False,Callipepla californica,calqua,nombre,,,True,Callipepla californica,nombre
+Campephilus magellanicus,Picamaderos de Magallanes,Campephilus magellanicus_Magellanic Woodpecker,nombre,False,Campephilus magellanicus,magwoo1,nombre,,,True,Campephilus magellanicus,nombre
+Caracara plancus,Caracara Carancho,Caracara plancus_Crested Caracara,nombre,False,Caracara plancus,y00678,nombre,,,True,Caracara plancus,nombre
+Catamenia analis,Semillero Colifajado,Catamenia analis_Band-tailed Seedeater,nombre,False,Catamenia analis,batsee1,nombre,,,True,Catamenia analis,nombre
+Cathartes aura,Aura Gallipavo,Cathartes aura_Turkey Vulture,nombre,False,Cathartes aura,turvul,nombre,,,True,Cathartes aura,nombre
+Charadrius alticola,Chorlitejo Andino,,no_existe_en_2.4,False,Anarhynchus alticola,punplo1,nombre_ingles,,,True,Anarhynchus alticola,nombre_v3
+Charadrius collaris,Chorlitejo de Azara,Charadrius collaris_Collared Plover,nombre,False,Anarhynchus collaris,colplo1,codigo_via_2.4,,,True,Anarhynchus collaris,nombre_v3
+Charadrius falklandicus,Chorlitejo Malvinero,Charadrius falklandicus_Two-banded Plover,nombre,False,Anarhynchus falklandicus,twbplo1,codigo_via_2.4,,,True,Anarhynchus falklandicus,nombre_v3
+Charadrius modestus,Chorlito Chileno,Charadrius modestus_Rufous-chested Dotterel,nombre,False,Zonibyx modestus,rucdot1,codigo_via_2.4,,,True,Zonibyx modestus,nombre_v3
+Charadrius vociferus,Chorlitejo Culirrojo,Charadrius vociferus_Killdeer,nombre,False,Charadrius vociferus,killde,nombre,,,True,Charadrius vociferus,nombre
+Chloephaga hybrida,Cauquén Caranca,,no_existe_en_2.4,False,Chloephaga hybrida,kelgoo1,nombre,,,True,Chloephaga hybrida,nombre
+Chloephaga melanoptera,Cauquén Guayata,Oressochen melanopterus_Andean Goose,codigo,True,Oressochen melanopterus,andgoo1,nombre_ingles,,,True,Oressochen melanopterus,nombre_v3
+Chloephaga picta,Cauquén Común,Chloephaga picta_Upland Goose,nombre,False,Chloephaga picta,uplgoo1,nombre,,,True,Chloephaga picta,nombre
+Chloephaga poliocephala,Cauquén Cabecigrís,,no_existe_en_2.4,False,Chloephaga poliocephala,ashgoo1,nombre,,,True,Chloephaga poliocephala,nombre
+Chloephaga rubidiceps,Cauquén Colorado,,no_existe_en_2.4,False,Chloephaga rubidiceps,ruhgoo1,nombre,,,True,Chloephaga rubidiceps,nombre
+Chroicocephalus maculipennis,Gaviota Cahuil,Chroicocephalus maculipennis_Brown-hooded Gull,nombre,False,Chroicocephalus maculipennis,brhgul2,nombre,,,True,Chroicocephalus maculipennis,nombre
+Chroicocephalus serranus,Gaviota Andina,Chroicocephalus serranus_Andean Gull,nombre,False,Chroicocephalus serranus,andgul1,nombre,,,True,Chroicocephalus serranus,nombre
+Cinclodes albiventris,Remolinera Común Meridional,Cinclodes albiventris_Cream-winged Cinclodes,nombre,False,Cinclodes albiventris,crwcin1,nombre,,,True,Cinclodes albiventris,nombre
+Cinclodes atacamensis,Remolinera Castaña,,no_existe_en_2.4,False,Cinclodes atacamensis,whwcin1,nombre,,,True,Cinclodes atacamensis,nombre
+Cinclodes fuscus,Remolinera Fusca,Cinclodes fuscus_Buff-winged Cinclodes,nombre,False,Cinclodes fuscus,buwcin1,nombre,,,True,Cinclodes fuscus,nombre
+Cinclodes nigrofumosus,Remolinera Costera Chilena,Cinclodes nigrofumosus_Seaside Cinclodes,nombre,False,Cinclodes nigrofumosus,seacin1,nombre,,,True,Cinclodes nigrofumosus,nombre
+Cinclodes oustaleti,Remolinera Chica,Cinclodes oustaleti_Gray-flanked Cinclodes,nombre,False,Cinclodes oustaleti,gyfcin1,nombre,,,True,Cinclodes oustaleti,nombre
+Cinclodes patagonicus,Remolinera Araucana,Cinclodes patagonicus_Dark-bellied Cinclodes,nombre,False,Cinclodes patagonicus,dabcin1,nombre,,,True,Cinclodes patagonicus,nombre
+Circus cinereus,Aguilucho Vari,,no_existe_en_2.4,False,Circus cinereus,cinhar1,nombre,,,True,Circus cinereus,nombre
+Cistothorus platensis,Cucarachero Sabanero,Cistothorus platensis_Grass Wren,nombre,False,Cistothorus platensis,sedwre,nombre,,,True,Cistothorus platensis,nombre
+Colaptes pitius,Carpintero Pitío,Colaptes pitius_Chilean Flicker,nombre,False,Colaptes pitius,chifli1,nombre,,,True,Colaptes pitius,nombre
+Colaptes rupicola,Carpintero Andino,Colaptes rupicola_Andean Flicker,nombre,False,Colaptes rupicola,andfli1,nombre,,,True,Colaptes rupicola,nombre
+Colibri coruscans,Colibrí Rutilante,Colibri coruscans_Sparkling Violetear,nombre,False,Colibri coruscans,spvear1,nombre,,,True,Colibri coruscans,nombre
+Colorhamphus parvirostris,Peutrén,Colorhamphus parvirostris_Patagonian Tyrant,nombre,False,Colorhamphus parvirostris,pattyr2,nombre,,,True,Colorhamphus parvirostris,nombre
+Columba livia,Paloma Bravía,Columba livia_Rock Pigeon,nombre,False,Columba livia,rocpig,nombre,,,True,Columba livia,nombre
+Columbina cruziana,Columbina Quiquagua,Columbina cruziana_Croaking Ground Dove,nombre,False,Columbina cruziana,crgdov1,nombre,,,True,Columbina cruziana,nombre
+Columbina picui,Columbina Picuí,Columbina picui_Picui Ground Dove,nombre,False,Columbina picui,pigdov1,nombre,,,True,Columbina picui,nombre
+Conirostrum binghami,Conirrostro Gigante,Conirostrum binghami_Giant Conebill,nombre,False,Conirostrum binghami,giacon1,nombre,,,True,Conirostrum binghami,nombre
+Conirostrum cinereum,Conirrostro Cinéreo,Conirostrum cinereum_Cinereous Conebill,nombre,False,Conirostrum cinereum,cincon1,nombre,,,True,Conirostrum cinereum,nombre
+Conirostrum tamarugense,Conirrostro de Tamarugal,Conirostrum tamarugense_Tamarugo Conebill,nombre,False,Conirostrum tamarugense,tamcon1,nombre,,,True,Conirostrum tamarugense,nombre
+Coragyps atratus,Zopilote Negro,Coragyps atratus_Black Vulture,nombre,False,Coragyps atratus,blkvul,nombre,,,True,Coragyps atratus,nombre
+Coscoroba coscoroba,Cisne Coscoroba,Coscoroba coscoroba_Coscoroba Swan,nombre,False,Coscoroba coscoroba,cosswa1,nombre,,,True,Coscoroba coscoroba,nombre
+Curaeus curaeus,Tordo Patagón,Curaeus curaeus_Austral Blackbird,nombre,False,Curaeus curaeus,ausbla1,nombre,,,True,Curaeus curaeus,nombre
+Cyanoliseus patagonus,Loro Barranquero,Cyanoliseus patagonus_Burrowing Parakeet,nombre,False,Cyanoliseus patagonus,burpar,nombre,,,True,Cyanoliseus patagonus,nombre
+Cygnus melancoryphus,Cisne Cuellinegro,Cygnus melancoryphus_Black-necked Swan,nombre,False,Cygnus melancoryphus,blnswa2,nombre,,,True,Cygnus melancoryphus,nombre
+Diglossa brunneiventris,Pinchaflor Gorjinegro,Diglossa brunneiventris_Black-throated Flowerpiercer,nombre,False,Diglossa brunneiventris,bktflo1,nombre,,,True,Diglossa brunneiventris,nombre
+Diuca diuca,Diuca Común,Diuca diuca_Diuca Finch,nombre,False,Diuca diuca,codfin1,nombre,,,True,Diuca diuca,nombre
+Elaenia albiceps,Fiofío Crestiblanco,Elaenia albiceps_White-crested Elaenia,nombre,False,Elaenia albiceps,whcela1,nombre,Elaenia chilensis,Elaenia chilensis,True,Elaenia albiceps,nombre
+Elaenia chilensis,Fiofío Crestiblanco,Elaenia albiceps_White-crested Elaenia,codigo,True,Elaenia albiceps,whcela1,manual,Elaenia albiceps,Elaenia albiceps,True,Elaenia albiceps,nombre_v3
+Elanus leucurus,Elanio Maromero,Elanus leucurus_White-tailed Kite,nombre,False,Elanus leucurus,whtkit,nombre,,,True,Elanus leucurus,nombre
+Enicognathus ferrugineus,Cotorra Cachaña,Enicognathus ferrugineus_Austral Parakeet,nombre,False,Enicognathus ferrugineus,auspar1,nombre,,,True,Enicognathus ferrugineus,nombre
+Enicognathus leptorhynchus,Cotorra Choroy,Enicognathus leptorhynchus_Slender-billed Parakeet,nombre,False,Enicognathus leptorhynchus,slbpar1,nombre,,,True,Enicognathus leptorhynchus,nombre
+Eugralla paradoxa,Churrín Grande,Eugralla paradoxa_Ochre-flanked Tapaculo,nombre,False,Eugralla paradoxa,ocftap1,nombre,,,True,Eugralla paradoxa,nombre
+Eulidia yarrellii,Colibrí de Arica,,no_existe_en_2.4,False,Eulidia yarrellii,chiwoo1,nombre,,,True,Eulidia yarrellii,nombre
+Falco femoralis,Halcón Aleto,Falco femoralis_Aplomado Falcon,nombre,False,Falco femoralis,aplfal,nombre,,,True,Falco femoralis,nombre
+Falco peregrinus,Halcón Peregrino,Falco peregrinus_Peregrine Falcon,nombre,False,Falco peregrinus,perfal,nombre,,,True,Falco peregrinus,nombre
+Falco sparverius,Cernícalo Americano,Falco sparverius_American Kestrel,nombre,False,Falco sparverius,amekes,nombre,,,True,Falco sparverius,nombre
+Fulica ardesiaca,Focha Andina,Fulica ardesiaca_Slate-colored Coot,nombre,False,Fulica ardesiaca,slccoo1,nombre,,,True,Fulica ardesiaca,nombre
+Fulica armillata,Focha de Ligas,Fulica armillata_Red-gartered Coot,nombre,False,Fulica armillata,regcoo1,nombre,,,True,Fulica armillata,nombre
+Fulica cornuta,Focha Cornuda,,no_existe_en_2.4,False,Fulica cornuta,horcoo1,nombre,,,True,Fulica cornuta,nombre
+Fulica gigantea,Focha Gigante,Fulica gigantea_Giant Coot,nombre,False,Fulica gigantea,giacoo1,nombre,,,True,Fulica gigantea,nombre
+Fulica leucoptera,Focha Aliblanca,,no_existe_en_2.4,False,Fulica leucoptera,whwcoo1,nombre,,,True,Fulica leucoptera,nombre
+Fulica rufifrons,Focha Frentirroja,Fulica rufifrons_Red-fronted Coot,nombre,False,Fulica rufifrons,refcoo1,nombre,,,True,Fulica rufifrons,nombre
+Gallinago magellanica,Agachadiza Magallánica,Gallinago magellanica_Magellanic Snipe,nombre,False,Gallinago magellanica,soasni3,nombre,,,True,Gallinago magellanica,nombre
+Gallinago paraguaiae,Agachadiza Paraguaya,Gallinago paraguaiae_Paraguayan Snipe,nombre,False,Gallinago paraguaiae,soasni2,nombre,,,True,Gallinago paraguaiae,nombre
+Gallinago stricklandii,Agachadiza Fueguina,,no_existe_en_2.4,False,Gallinago stricklandii,fuesni1,nombre,,,True,Gallinago stricklandii,nombre
+Geositta antarctica,Minero Austral,Geositta antarctica_Short-billed Miner,nombre,False,Geositta antarctica,shbmin1,nombre,,,True,Geositta antarctica,nombre
+Geositta cunicularia,Minero Común,Geositta cunicularia_Common Miner,nombre,False,Geositta cunicularia,commin1,nombre,,,True,Geositta cunicularia,nombre
+Geositta isabellina,Minero Grande,,no_existe_en_2.4,False,Geositta isabellina,crrmin1,nombre,,,True,Geositta isabellina,nombre
+Geositta maritima,Minero Gris,,no_existe_en_2.4,False,Geositta maritima,gramin1,nombre,,,True,Geositta maritima,nombre
+Geositta punensis,Minero Puneño,Geositta punensis_Puna Miner,nombre,False,Geositta punensis,punmin1,nombre,,,True,Geositta punensis,nombre
+Geositta rufipennis,Minero Rojizo,Geositta rufipennis_Rufous-banded Miner,nombre,False,Geositta rufipennis,rubmin1,nombre,,,True,Geositta rufipennis,nombre
+Geospizopsis plebejus,Yal Plebeyo,Geospizopsis plebejus_Ash-breasted Sierra Finch,nombre,False,Geospizopsis plebejus,absfin1,nombre,,,True,Geospizopsis plebejus,nombre
+Geospizopsis unicolor,Yal Plomizo,Geospizopsis unicolor_Plumbeous Sierra Finch,nombre,False,Geospizopsis unicolor,plsfin1,nombre,,,True,Geospizopsis unicolor,nombre
+Geranoaetus melanoleucus,Águila Mora,Geranoaetus melanoleucus_Black-chested Buzzard-Eagle,nombre,False,Geranoaetus melanoleucus,bcbeag1,nombre,,,True,Geranoaetus melanoleucus,nombre
+Geranoaetus polyosoma,Busardo Dorsirrojo,Geranoaetus polyosoma_Variable Hawk,nombre,False,Geranoaetus polyosoma,rebhaw2,nombre,,,True,Geranoaetus polyosoma,nombre
+Glaucidium nana,Mochuelo Patagón,Glaucidium nana_Austral Pygmy-Owl,nombre,False,Glaucidium nana,aupowl1,nombre,,,True,Glaucidium nana,nombre
+Glaucidium peruanum,Mochuelo Peruano,Glaucidium peruanum_Peruvian Pygmy-Owl,nombre,False,Glaucidium peruanum,pepowl1,nombre,,,True,Glaucidium peruanum,nombre
+Haematopus ater,Ostrero Negro Americano,Haematopus ater_Blackish Oystercatcher,nombre,False,Haematopus ater,blaoys1,nombre,,,True,Haematopus ater,nombre
+Haematopus leucopodus,Ostrero Magallánico,Haematopus leucopodus_Magellanic Oystercatcher,nombre,False,Haematopus leucopodus,magoys1,nombre,,,True,Haematopus leucopodus,nombre
+Haematopus palliatus,Ostrero Pío Americano,Haematopus palliatus_American Oystercatcher,nombre,False,Haematopus palliatus,ameoys,nombre,,,True,Haematopus palliatus,nombre
+Halobaena caerulea,Petrel Azulado,,no_existe_en_2.4,False,Halobaena caerulea,blupet1,nombre,,,False,Halobaena caerulea,nombre
+Heteronetta atricapilla,Pato Rinconero,,no_existe_en_2.4,False,Heteronetta atricapilla,blhduc1,nombre,,,True,Heteronetta atricapilla,nombre
+Himantopus melanurus,Cigüeñuela Cuellinegra,Himantopus mexicanus_Black-necked Stilt,codigo,True,Himantopus mexicanus,bknsti,manual,Himantopus mexicanus,Himantopus mexicanus,True,Himantopus mexicanus,nombre_v3
+Himantopus mexicanus,Cigüeñuela Cuellinegra,Himantopus mexicanus_Black-necked Stilt,nombre,False,Himantopus mexicanus,bknsti,nombre,Himantopus melanurus,Himantopus melanurus,True,Himantopus mexicanus,nombre
+Hirundo rustica,Golondrina Común,Hirundo rustica_Barn Swallow,nombre,False,Hirundo rustica,barswa,nombre,,,True,Hirundo rustica,nombre
+Hydrobates hornbyi,Paíño Acollarado,,no_existe_en_2.4,False,Hydrobates hornbyi,rispet1,nombre,,,True,Hydrobates hornbyi,nombre
+Hydrobates markhami,Paíño Ahumado,,no_existe_en_2.4,False,Hydrobates markhami,maspet,nombre,,,True,Hydrobates markhami,nombre
+Hydrobates tethys,Paíño de Galápagos,,no_existe_en_2.4,False,Hydrobates tethys,wrspet,nombre,,,True,Hydrobates tethys,nombre
+Hymenops perspicillatus,Viudita Picoplata,Hymenops perspicillatus_Spectacled Tyrant,nombre,False,Hymenops perspicillatus,spetyr1,nombre,,,True,Hymenops perspicillatus,nombre
+Idiopsar dorsalis,Yal Dorsirrojo,,no_existe_en_2.4,False,Idiopsar dorsalis,rbsfin1,nombre,,,True,Idiopsar dorsalis,nombre
+Idiopsar erythronotus,Yal Gorjiblanco,,no_existe_en_2.4,False,Idiopsar erythronotus,wtsfin1,nombre,,,True,Idiopsar erythronotus,nombre
+Idiopsar speculifer,Diuca Aliblanca,,no_existe_en_2.4,False,Idiopsar speculifer,wwdfin1,nombre,,,True,Idiopsar speculifer,nombre
+Ixobrychus involucris,Avetorillo Listado,Ixobrychus involucris_Stripe-backed Bittern,nombre,False,Botaurus involucris,stbbit1,codigo_via_2.4,,,True,Botaurus involucris,nombre_v3
+Larosterna inca,Charrán Inca,Larosterna inca_Inca Tern,nombre,False,Larosterna inca,incter1,nombre,,,True,Larosterna inca,nombre
+Larus belcheri,Gaviota Simeón,Larus belcheri_Belcher's Gull,nombre,False,Larus belcheri,belgul,nombre,,,True,Larus belcheri,nombre
+Larus dominicanus,Gaviota Cocinera,Larus dominicanus_Kelp Gull,nombre,False,Larus dominicanus,kelgul,nombre,,,True,Larus dominicanus,nombre
+Laterallus jamaicensis,Polluela Negruzca,Laterallus jamaicensis_Black Rail,nombre,False,Laterallus jamaicensis,blkrai,nombre,,,True,Laterallus jamaicensis,nombre
+Laterallus spiloptera,Polluela Overa,Porzana spiloptera_Dot-winged Crake,codigo,True,Laterallus spiloptera,dowcra1,nombre,,,True,,sin_par
+Leistes bellicosus,Loica Peruana,Leistes bellicosus_Peruvian Meadowlark,nombre,False,Leistes bellicosus,permea1,nombre,,,True,Leistes bellicosus,nombre
+Leistes loyca,Loica Común,Leistes loyca_Long-tailed Meadowlark,nombre,False,Leistes loyca,lotmea1,nombre,,,True,Leistes loyca,nombre
+Leptasthenura aegithaloides,Tijeral Colinegro,Leptasthenura aegithaloides_Plain-mantled Tit-Spinetail,nombre,False,Leptasthenura aegithaloides,pmtspi1,nombre,,,True,Leptasthenura aegithaloides,nombre
+Leptasthenura striata,Tijeral Listado,Leptasthenura striata_Streaked Tit-Spinetail,nombre,False,Leptasthenura striata,sttspi1,nombre,,,True,Leptasthenura striata,nombre
+Lessonia rufa,Negrito Austral,,no_existe_en_2.4,False,Lessonia rufa,ausneg1,nombre,,,True,Lessonia rufa,nombre
+Leucocarbo atriceps,,,no_existe_en_2.4,False,,,sin_par,,,False,Leucocarbo atriceps,nombre
+Leucocarbo magellanicus,Cormorán Magallánico,,no_existe_en_2.4,False,Leucocarbo magellanicus,magcor1,nombre,,,True,Leucocarbo magellanicus,nombre
+Leucophaeus modestus,Gaviota Garuma,Leucophaeus modestus_Gray Gull,nombre,False,Leucophaeus modestus,grygul,nombre,,,True,Leucophaeus modestus,nombre
+Leucophaeus pipixcan,Gaviota Pipizcan,Leucophaeus pipixcan_Franklin's Gull,nombre,False,Leucophaeus pipixcan,fragul,nombre,,,True,Leucophaeus pipixcan,nombre
+Leucophaeus scoresbii,Gaviota Patagona,Leucophaeus scoresbii_Dolphin Gull,nombre,False,Leucophaeus scoresbii,dolgul2,nombre,,,True,Leucophaeus scoresbii,nombre
+Limosa haemastica,Aguja Café,Limosa haemastica_Hudsonian Godwit,nombre,False,Limosa haemastica,hudgod,nombre,,,True,Limosa haemastica,nombre
+Lophonetta specularioides,Ánade Juarjal,Lophonetta specularioides_Crested Duck,nombre,False,Lophonetta specularioides,creduc1,nombre,,,True,Lophonetta specularioides,nombre
+Mareca sibilatrix,Silbón Overo,Mareca sibilatrix_Chiloe Wigeon,nombre,False,Mareca sibilatrix,chiwig1,nombre,,,True,Mareca sibilatrix,nombre
+Megaceryle torquata,Martín Gigante Neotropical,Megaceryle torquata_Ringed Kingfisher,nombre,False,Megaceryle torquata,rinkin1,nombre,,,True,Megaceryle torquata,nombre
+Megarynchus pitangua,Bienteveo Pitanguá,Megarynchus pitangua_Boat-billed Flycatcher,nombre,False,Megarynchus pitangua,bobfly1,nombre,,,True,Megarynchus pitangua,nombre
+Melanodera melanodera,Yal Cejiblanco,Melanodera melanodera_White-bridled Finch,nombre,False,Melanodera melanodera,cawfin1,nombre,,,True,Melanodera melanodera,nombre
+Melanodera xanthogramma,Yal Cejiamarillo,Melanodera xanthogramma_Yellow-bridled Finch,nombre,False,Melanodera xanthogramma,yebfin1,nombre,,,True,Melanodera xanthogramma,nombre
+Merganetta armata,Pato Torrentero,,no_existe_en_2.4,False,Merganetta armata,torduc1,nombre,,,True,Merganetta armata,nombre
+Metriopelia aymara,Palomita Aimará,,no_existe_en_2.4,False,Metriopelia aymara,gsgdov1,nombre,,,True,Metriopelia aymara,nombre
+Metriopelia melanoptera,Palomita Alinegra,Metriopelia melanoptera_Black-winged Ground Dove,nombre,False,Metriopelia melanoptera,bwgdov1,nombre,,,True,Metriopelia melanoptera,nombre
+Milvago chimango,Caracara Chimango,Milvago chimango_Chimango Caracara,nombre,False,Daptrius chimango,chicar1,codigo_via_2.4,,,True,Daptrius chimango,nombre_v3
+Mimus patagonicus,Sinsonte Patagón,Mimus patagonicus_Patagonian Mockingbird,nombre,False,Mimus patagonicus,patmoc1,nombre,,,True,Mimus patagonicus,nombre
+Mimus thenca,Sinsonte Tenca,Mimus thenca_Chilean Mockingbird,nombre,False,Mimus thenca,chimoc1,nombre,,,True,Mimus thenca,nombre
+Mimus triurus,Sinsonte Trescolas,Mimus triurus_White-banded Mockingbird,nombre,False,Mimus triurus,whbmoc1,nombre,,,True,Mimus triurus,nombre
+Molothrus bonariensis,Tordo Renegrido,Molothrus bonariensis_Shiny Cowbird,nombre,False,Molothrus bonariensis,shicow,nombre,,,True,Molothrus bonariensis,nombre
+Molothrus rufoaxillaris,Tordo Chillón,Molothrus rufoaxillaris_Screaming Cowbird,nombre,False,Molothrus rufoaxillaris,scrcow1,nombre,,,True,Molothrus rufoaxillaris,nombre
+Muscisaxicola albifrons,Dormilona Gigante,,no_existe_en_2.4,False,Muscisaxicola albifrons,wfgtyr1,nombre,,,True,Muscisaxicola albifrons,nombre
+Muscisaxicola albilora,Dormilona Cejiblanca,Muscisaxicola albilora_White-browed Ground-Tyrant,nombre,False,Muscisaxicola albilora,wbgtyr1,nombre,,,True,Muscisaxicola albilora,nombre
+Muscisaxicola flavinucha,Dormilona Fraile,,no_existe_en_2.4,False,Muscisaxicola flavinucha,ongtyr1,nombre,,,True,Muscisaxicola flavinucha,nombre
+Muscisaxicola frontalis,Dormilona Frentinegra,,no_existe_en_2.4,False,Muscisaxicola frontalis,bfgtyr1,nombre,,,True,Muscisaxicola frontalis,nombre
+Muscisaxicola maclovianus,Dormilona Carinegra,,no_existe_en_2.4,False,Muscisaxicola maclovianus,dafgrt1,nombre,,,True,Muscisaxicola maclovianus,nombre
+Muscisaxicola maculirostris,Dormilona Chica,Muscisaxicola maculirostris_Spot-billed Ground-Tyrant,nombre,False,Muscisaxicola maculirostris,sbgtyr1,nombre,,,True,Muscisaxicola maculirostris,nombre
+Muscisaxicola rufivertex,Dormilona Nuquirroja,,no_existe_en_2.4,False,Muscisaxicola rufivertex,rngtyr1,nombre,,,True,Muscisaxicola rufivertex,nombre
+Myiophobus fasciatus,Mosquero Estriado,Myiophobus fasciatus_Bran-colored Flycatcher,nombre,False,Myiophobus fasciatus,brcfly1,nombre,,,True,Myiophobus fasciatus,nombre
+Myiopsitta monachus,Perico Monje Argentino,Myiopsitta monachus_Monk Parakeet,nombre,False,Myiopsitta monachus,monpar1,nombre,,,True,Myiopsitta monachus,nombre
+Nannopterum brasilianum,Cormorán Biguá,Nannopterum brasilianum_Neotropic Cormorant,nombre,False,Nannopterum brasilianum,neocor,nombre,,,True,Nannopterum brasilianum,nombre
+Neoxolmis rufiventris,Monjita Chocolate,,no_existe_en_2.4,False,Neoxolmis rufiventris,chvtyr2,nombre,,,True,Neoxolmis rufiventris,nombre
+Nothoprocta perdicaria,Tinamú Chileno,Nothoprocta perdicaria_Chilean Tinamou,nombre,False,Nothoprocta perdicaria,chitin1,nombre,,,True,Nothoprocta perdicaria,nombre
+Numenius hudsonicus,Zarapito Trinador Americano,Numenius phaeopus_Whimbrel,especie_madre,False,Numenius hudsonicus,whimbr3,nombre,Numenius phaeopus,,True,Numenius phaeopus,nombre_2.4
+Numenius phaeopus,Zarapito Trinador Euroasiático,Numenius phaeopus_Whimbrel,nombre,False,Numenius phaeopus,whimbr5,nombre,Numenius hudsonicus,,True,Numenius phaeopus,nombre
+Nycticorax nycticorax,Martinete Común,Nycticorax nycticorax_Black-crowned Night-Heron,nombre,False,Nycticorax nycticorax,bcnher,nombre,,,True,Nycticorax nycticorax,nombre
+Oceanites gracilis,Paíño de Elliot,,no_existe_en_2.4,False,Oceanites gracilis,wvspet1,nombre,,,True,Oceanites gracilis,nombre
+Oceanites oceanicus,Paíño de Wilson,,no_existe_en_2.4,False,Oceanites oceanicus,wispet,nombre,,,True,Oceanites oceanicus,nombre
+Oceanites pincoyae,Paíño Pincoya,,no_existe_en_2.4,False,Oceanites pincoyae,pumstp1,nombre,,,False,Oceanites pincoyae,nombre
+Ochetorhynchus melanurus,Chiricoca,Ochetorhynchus melanurus_Crag Chilia,nombre,False,Ochetorhynchus melanurus,crachi1,nombre,,,True,Ochetorhynchus melanurus,nombre
+Ochetorhynchus phoenicurus,Bandurrita Patagona,Ochetorhynchus phoenicurus_Band-tailed Earthcreeper,nombre,False,Ochetorhynchus phoenicurus,batear1,nombre,,,True,Ochetorhynchus phoenicurus,nombre
+Ochetorhynchus ruficaudus,Bandurrita Piquirrecta,Ochetorhynchus ruficaudus_Straight-billed Earthcreeper,nombre,False,Ochetorhynchus ruficaudus,stbear2,nombre,,,True,Ochetorhynchus ruficaudus,nombre
+Ochthoeca leucophrys,Pitajo Gris,Ochthoeca leucophrys_White-browed Chat-Tyrant,nombre,False,Ochthoeca leucophrys,wbctyr1,nombre,,,True,Ochthoeca leucophrys,nombre
+Ochthoeca oenanthoides,Pitajo Canela,Ochthoeca oenanthoides_d'Orbigny's Chat-Tyrant,nombre,False,Ochthoeca oenanthoides,dorcht1,nombre,,,True,Ochthoeca oenanthoides,nombre
+Oreopholus ruficollis,Chorlito Cabezón,Oreopholus ruficollis_Tawny-throated Dotterel,nombre,False,Oreopholus ruficollis,tatdot1,nombre,,,True,Oreopholus ruficollis,nombre
+Oreotrochilus estella,Colibrí Puneño,Oreotrochilus estella_Andean Hillstar,nombre,False,Oreotrochilus estella,andhil3,nombre,,,True,Oreotrochilus estella,nombre
+Oreotrochilus leucopleurus,Colibrí Cordillerano,,no_existe_en_2.4,False,Oreotrochilus leucopleurus,whshil1,nombre,,,True,Oreotrochilus leucopleurus,nombre
+Orochelidon andecola,Golondrina Andina,,no_existe_en_2.4,False,Orochelidon andecola,andswa2,nombre,,,True,Orochelidon andecola,nombre
+Oxyura ferruginea,Malvasía Andina,Oxyura ferruginea_Andean Duck,nombre,False,Oxyura ferruginea,andduc1,nombre,,,False,Oxyura ferruginea,nombre
+Oxyura vittata,Malvasía Argentina,,no_existe_en_2.4,False,Oxyura vittata,lakduc1,nombre,,,True,Oxyura vittata,nombre
+Parabuteo unicinctus,Busardo Mixto,Parabuteo unicinctus_Harris's Hawk,nombre,False,Parabuteo unicinctus,hrshaw,nombre,,,True,Parabuteo unicinctus,nombre
+Pardirallus sanguinolentus,Rascón Gallineta,Pardirallus sanguinolentus_Plumbeous Rail,nombre,False,Pardirallus sanguinolentus,plurai1,nombre,,,True,Pardirallus sanguinolentus,nombre
+Passer domesticus,Gorrión Común,Passer domesticus_House Sparrow,nombre,False,Passer domesticus,houspa,nombre,,,True,Passer domesticus,nombre
+Patagioenas araucana,Paloma Araucana,Patagioenas araucana_Chilean Pigeon,nombre,False,Patagioenas araucana,chipig2,nombre,,,True,Patagioenas araucana,nombre
+Patagioenas maculosa,Paloma Moteada Común,Patagioenas maculosa_Spot-winged Pigeon,nombre,False,Patagioenas maculosa,spwpig3,nombre,,,True,Patagioenas maculosa,nombre
+Patagona gigas,Colibrí Gigante,Patagona gigas_Giant Hummingbird,nombre,False,Patagona gigas,giahum1,nombre,,,True,Patagona gigas,nombre
+Pelecanoides garnotii,Potoyunco Peruano,,no_existe_en_2.4,False,Pelecanoides garnotii,pedpet1,nombre,,,True,Pelecanoides garnotii,nombre
+Pelecanoides magellani,Potoyunco Magallánico,,no_existe_en_2.4,False,Pelecanoides magellani,madpet1,nombre,,,False,Pelecanoides magellani,nombre
+Petrochelidon pyrrhonota,Golondrina Risquera,Petrochelidon pyrrhonota_Cliff Swallow,nombre,False,Petrochelidon pyrrhonota,cliswa,nombre,,,True,Petrochelidon pyrrhonota,nombre
+Phalcoboenus megalopterus,Caracara Andino,,no_existe_en_2.4,False,Daptrius megalopterus,moucar1,manual,,,True,Daptrius megalopterus,nombre_v3
+Phegornis mitchellii,Chorlitejo Cordillerano,Phegornis mitchellii_Diademed Sandpiper-Plover,nombre,False,Phegornis mitchellii,diaplo1,nombre,,,True,Phegornis mitchellii,nombre
+Phleocryptes melanops,Junquero,Phleocryptes melanops_Wren-like Rushbird,nombre,False,Phleocryptes melanops,wrlrus1,nombre,,,True,Phleocryptes melanops,nombre
+Phoenicoparrus andinus,Parina Grande,Phoenicoparrus andinus_Andean Flamingo,nombre,False,Phoenicoparrus andinus,andfla2,nombre,,,True,Phoenicoparrus andinus,nombre
+Phoenicopterus chilensis,Flamenco Chileno,Phoenicopterus chilensis_Chilean Flamingo,nombre,False,Phoenicopterus chilensis,chifla1,nombre,,,True,Phoenicopterus chilensis,nombre
+Phrygilus atriceps,Yal Cabecinegro,Phrygilus atriceps_Black-hooded Sierra Finch,nombre,False,Phrygilus atriceps,bhsfin1,nombre,,,True,Phrygilus atriceps,nombre
+Phrygilus gayi,Yal Cabecigrís,Phrygilus gayi_Gray-hooded Sierra Finch,nombre,False,Phrygilus gayi,gyhsif1,nombre,,,True,Phrygilus gayi,nombre
+Phrygilus patagonicus,Yal Patagón,Phrygilus patagonicus_Patagonian Sierra Finch,nombre,False,Phrygilus patagonicus,pasfin1,nombre,,,True,Phrygilus patagonicus,nombre
+Phytotoma rara,Cortarramas Chileno,Phytotoma rara_Rufous-tailed Plantcutter,nombre,False,Phytotoma rara,rutpla1,nombre,,,True,Phytotoma rara,nombre
+Plegadis chihi,Morito Cariblanco,Plegadis chihi_White-faced Ibis,nombre,False,Plegadis chihi,whfibi,nombre,,,True,Plegadis chihi,nombre
+Plegadis ridgwayi,Morito de la Puna,Plegadis ridgwayi_Puna Ibis,nombre,False,Plegadis ridgwayi,punibi1,nombre,,,True,Plegadis ridgwayi,nombre
+Pluvialis dominica,Chorlito Dorado Americano,Pluvialis dominica_American Golden-Plover,nombre,False,Pluvialis dominica,amgplo,nombre,,,True,Pluvialis dominica,nombre
+Pluvialis squatarola,Chorlito Gris,Pluvialis squatarola_Black-bellied Plover,nombre,False,Pluvialis squatarola,bkbplo,nombre,,,True,Pluvialis squatarola,nombre
+Pluvianellus socialis,Chorlito de Magallanes,,no_existe_en_2.4,False,Pluvianellus socialis,magplo1,nombre,,,True,Pluvianellus socialis,nombre
+Podiceps major,Somormujo Macachón,Podiceps major_Great Grebe,nombre,False,Podiceps major,gregre1,nombre,,,True,Podiceps major,nombre
+Podiceps occipitalis,Zampullín Plateado,Podiceps occipitalis_Silvery Grebe,nombre,False,Podiceps occipitalis,silgre1,nombre,,,True,Podiceps occipitalis,nombre
+Podilymbus podiceps,Zampullín Picogrueso,Podilymbus podiceps_Pied-billed Grebe,nombre,False,Podilymbus podiceps,pibgre,nombre,,,True,Podilymbus podiceps,nombre
+Poikilocarbo gaimardi,Cormorán Chuita,,no_existe_en_2.4,False,Poikilocarbo gaimardi,relcor1,nombre,,,True,Poikilocarbo gaimardi,nombre
+Porphyriops melanops,Gallineta Pintada,Porphyriops melanops_Spot-flanked Gallinule,nombre,False,Porphyriops melanops,spfgal1,nombre,,,True,Porphyriops melanops,nombre
+Porphyrospiza alaudina,Yal Platero,Rhopospina alaudina_Band-tailed Sierra Finch,codigo,True,Rhopospina alaudina,btsfin1,nombre_ingles,,,True,Rhopospina alaudina,nombre_v3
+Procellaria aequinoctialis,Pardela Gorjiblanca,,no_existe_en_2.4,False,Procellaria aequinoctialis,whcpet1,nombre,,,True,Procellaria aequinoctialis,nombre
+Pseudasthenes humicola,Canastero Colinegro,Pseudasthenes humicola_Dusky-tailed Canastero,nombre,False,Pseudasthenes humicola,dutcan1,nombre,,,True,Pseudasthenes humicola,nombre
+Pseudocolopteryx citreola,Doradito Limón,Pseudocolopteryx citreola_Ticking Doradito,nombre,False,Pseudocolopteryx citreola,ticdor1,nombre,,,True,Pseudocolopteryx citreola,nombre
+Psilopsiagon aurifrons,Catita Frentidorada,Psilopsiagon aurifrons_Mountain Parakeet,nombre,False,Psilopsiagon aurifrons,moupar2,nombre,,,True,Psilopsiagon aurifrons,nombre
+Pterodroma heraldica,Petrel del Herald,,no_existe_en_2.4,False,Pterodroma heraldica,herpet2,nombre,,,True,Pterodroma heraldica,nombre
+Pterodroma neglecta,Petrel de las Kermadec,Pterodroma neglecta_Kermadec Petrel,nombre,False,Pterodroma neglecta,kerpet,nombre,,,True,Pterodroma neglecta,nombre
+Pteroptochos castaneus,Huet-Huet Gorjicastaño,Pteroptochos castaneus_Chestnut-throated Huet-huet,nombre,False,Pteroptochos castaneus,cthhue1,nombre,,,True,Pteroptochos castaneus,nombre
+Pteroptochos megapodius,Huet-Huet Turca,Pteroptochos megapodius_Moustached Turca,nombre,False,Pteroptochos megapodius,moutur1,nombre,,,True,Pteroptochos megapodius,nombre
+Pteroptochos tarnii,Huet-Huet Gorjinegro,Pteroptochos tarnii_Black-throated Huet-huet,nombre,False,Pteroptochos tarnii,bthhue1,nombre,,,True,Pteroptochos tarnii,nombre
+Puffinus nativitatis,Pardela de Kiritimati,Puffinus nativitatis_Christmas Shearwater,nombre,False,Puffinus nativitatis,chrshe,nombre,,,True,Puffinus nativitatis,nombre
+Pygarrhichas albogularis,Picolezna Comesebo,Pygarrhichas albogularis_White-throated Treerunner,nombre,False,Pygarrhichas albogularis,whttre2,nombre,,,True,Pygarrhichas albogularis,nombre
+Pygochelidon cyanoleuca,Golondrina Barranquera,Pygochelidon cyanoleuca_Blue-and-white Swallow,nombre,False,Pygochelidon cyanoleuca,bawswa1,nombre,,,True,Pygochelidon cyanoleuca,nombre
+Pyrocephalus obscurus,Mosquero Cardenal,Pyrocephalus rubinus_Vermilion Flycatcher,codigo,True,Pyrocephalus rubinus,verfly,nombre_ingles,Pyrocephalus rubinus,Pyrocephalus rubinus,True,Pyrocephalus rubinus,nombre_v3
+Pyrocephalus rubinus,Mosquero Cardenal,Pyrocephalus rubinus_Vermilion Flycatcher,nombre,False,Pyrocephalus rubinus,verfly,nombre,Pyrocephalus obscurus,Pyrocephalus obscurus,True,Pyrocephalus rubinus,nombre
+Pyrope pyrope,Diucón,Pyrope pyrope_Fire-eyed Diucon,nombre,False,Pyrope pyrope,fiediu1,nombre,,,True,Pyrope pyrope,nombre
+Rallus antarcticus,Rascón Pidén,Rallus antarcticus_Austral Rail,nombre,False,Rallus antarcticus,ausrai1,nombre,,,True,Rallus antarcticus,nombre
+Rauenia bonariensis,Tangara Naranjera,Rauenia bonariensis_Blue-and-yellow Tanager,nombre,False,Rauenia bonariensis,baytan3,nombre,,,True,Rauenia bonariensis,nombre
+Recurvirostra andina,Avoceta Andina,Recurvirostra andina_Andean Avocet,nombre,False,Recurvirostra andina,andavo1,nombre,,,True,Recurvirostra andina,nombre
+Rhea pennata,Ñandú Petiso,,no_existe_en_2.4,False,Rhea pennata,lesrhe2,nombre,,,False,Rhea pennata,nombre
+Rhodopis vesper,Colibrí del Atacama,,no_existe_en_2.4,False,Rhodopis vesper,oashum1,nombre,,,True,Rhodopis vesper,nombre
+Rhopospina fruticeti,Yal Pechinegro,Rhopospina fruticeti_Mourning Sierra Finch,nombre,False,Rhopospina fruticeti,mosfin1,nombre,,,True,Rhopospina fruticeti,nombre
+Rollandia rolland,Zampullín Pimpollo,,no_existe_en_2.4,False,Rollandia rolland,whtgre3,nombre,,,True,Rollandia rolland,nombre
+Rynchops niger,Rayador Americano,Rynchops niger_Black Skimmer,nombre,False,Rynchops niger,blkski,nombre,,,True,Rynchops niger,nombre
+Saltator aurantiirostris,Pepitero Piquigualdo,Saltator aurantiirostris_Golden-billed Saltator,nombre,False,Saltator aurantiirostris,gobsal1,nombre,,,True,Saltator aurantiirostris,nombre
+Sappho sparganurus,Colibrí Cometa,Sappho sparganurus_Red-tailed Comet,nombre,False,Sappho sparganurus,retcom1,nombre,,,True,Sappho sparganurus,nombre
+Scelorchilus albicollis,Tapaculo Gorjiblanco,Scelorchilus albicollis_White-throated Tapaculo,nombre,False,Scelorchilus albicollis,whttap1,nombre,,,True,Scelorchilus albicollis,nombre
+Scelorchilus rubecula,Tapaculo Chucao,Scelorchilus rubecula_Chucao Tapaculo,nombre,False,Scelorchilus rubecula,chutap1,nombre,,,True,Scelorchilus rubecula,nombre
+Scytalopus fuscus,Churrín Sombrío,Scytalopus fuscus_Dusky Tapaculo,nombre,False,Scytalopus fuscus,dustap1,nombre,,,True,Scytalopus fuscus,nombre
+Scytalopus magellanicus,Churrín Magallánico,Scytalopus magellanicus_Magellanic Tapaculo,nombre,False,Scytalopus magellanicus,magtap1,nombre,,,True,Scytalopus magellanicus,nombre
+Sephanoides fernandensis,Colibrí de las Juan Fernández,,no_existe_en_2.4,False,Sephanoides fernandensis,juffir1,nombre,,,True,Sephanoides fernandensis,nombre
+Sephanoides sephaniodes,Colibrí Austral,Sephanoides sephaniodes_Green-backed Firecrown,nombre,False,Sephanoides sephaniodes,grbfir1,nombre,,,True,Sephanoides sephaniodes,nombre
+Sicalis auriventris,Chirigüe Grande,Sicalis auriventris_Greater Yellow-Finch,nombre,False,Sicalis auriventris,gryfin2,nombre,,,True,Sicalis auriventris,nombre
+Sicalis flaveola,Chirigüe Azafranado,Sicalis flaveola_Saffron Finch,nombre,False,Sicalis flaveola,saffin,nombre,,,True,Sicalis flaveola,nombre
+Sicalis lebruni,Chirigüe Austral,Sicalis lebruni_Patagonian Yellow-Finch,nombre,False,Sicalis lebruni,payfin1,nombre,,,True,Sicalis lebruni,nombre
+Sicalis luteola,Chirigüe Sabanero,Sicalis luteola_Grassland Yellow-Finch,nombre,False,Sicalis luteola,gryfin1,nombre,,,True,Sicalis luteola,nombre
+Sicalis olivascens,Chirigüe Oliváceo,Sicalis olivascens_Greenish Yellow-Finch,nombre,False,Sicalis olivascens,gryfin3,nombre,,,True,Sicalis olivascens,nombre
+Sicalis raimondii,Chirigüe de Raimondi,,no_existe_en_2.4,False,Sicalis raimondii,rayfin1,nombre,,,True,Sicalis raimondii,nombre
+Sicalis uropigyalis,Chirigüe Culigualdo,Sicalis uropygialis_Bright-rumped Yellow-Finch,codigo,True,Sicalis uropygialis,bryfin1,nombre_ingles,,,True,Sicalis uropygialis,nombre_v3
+Spatula cyanoptera,Cerceta Colorada,Spatula cyanoptera_Cinnamon Teal,nombre,False,Spatula cyanoptera,cintea,nombre,,,True,Spatula cyanoptera,nombre
+Spatula platalea,Cuchara Argentino,Spatula platalea_Red Shoveler,nombre,False,Spatula platalea,redsho1,nombre,,,True,Spatula platalea,nombre
+Spatula puna,Cerceta de la Puna,Spatula puna_Puna Teal,nombre,False,Spatula puna,puntea1,nombre,,,True,Spatula puna,nombre
+Speculanas specularis,Ánade Anteojillo,,no_existe_en_2.4,False,Speculanas specularis,speduc2,nombre,,,True,Speculanas specularis,nombre
+Spheniscus humboldti,Pingüino de Humboldt,,no_existe_en_2.4,False,Spheniscus humboldti,humpen1,nombre,,,False,Spheniscus humboldti,nombre
+Spheniscus magellanicus,Pingüino Magallánico,Spheniscus magellanicus_Magellanic Penguin,nombre,False,Spheniscus magellanicus,magpen1,nombre,,,True,Spheniscus magellanicus,nombre
+Spinus atratus,Jilguero Negro,Spinus atratus_Black Siskin,nombre,False,Spinus atratus,blasis1,nombre,,,True,Spinus atratus,nombre
+Spinus barbatus,Jilguero Golinegro,Spinus barbatus_Black-chinned Siskin,nombre,False,Spinus barbatus,blcsis2,nombre,,,True,Spinus barbatus,nombre
+Spinus crassirostris,Jilguero Piquigrueso,Spinus crassirostris_Thick-billed Siskin,nombre,False,Spinus crassirostris,thbsis1,nombre,,,True,Spinus crassirostris,nombre
+Spinus magellanicus,Jilguero Encapuchado,Spinus magellanicus_Hooded Siskin,nombre,False,Spinus magellanicus,hoosis1,nombre,,,True,Spinus magellanicus,nombre
+Spinus uropygialis,Jilguero Cordillerano,,no_existe_en_2.4,False,Spinus uropygialis,yersis1,nombre,,,True,Spinus uropygialis,nombre
+Sporophila telasco,Semillero Gorjicastaño,Sporophila telasco_Chestnut-throated Seedeater,nombre,False,Sporophila telasco,chtsee1,nombre,,,True,Sporophila telasco,nombre
+Stercorarius chilensis,Págalo Chileno,,no_existe_en_2.4,False,Stercorarius chilensis,chisku1,nombre,,,True,Stercorarius chilensis,nombre
+Sterna hirundinacea,Charrán Sudamericano,Sterna hirundinacea_South American Tern,nombre,False,Sterna hirundinacea,soater1,nombre,,,True,Sterna hirundinacea,nombre
+Sterna trudeaui,Charrán Coroniblanco,Sterna trudeaui_Snowy-crowned Tern,nombre,False,Sterna trudeaui,truter,nombre,,,True,Sterna trudeaui,nombre
+Sternula lorata,Charrancito Peruano,,no_existe_en_2.4,False,Sternula lorata,perter2,nombre,,,True,Sternula lorata,nombre
+Strix rufipes,Cárabo Bataraz,Strix rufipes_Rufous-legged Owl,nombre,False,Strix rufipes,rulowl1,nombre,,,True,Strix rufipes,nombre
+Sula variegata,Piquero Peruano,,no_existe_en_2.4,False,Sula variegata,perboo1,nombre,,,True,Sula variegata,nombre
+Sylviorthorhynchus desmurii,Tijeral Colilargo,Sylviorthorhynchus desmursii_Des Murs's Wiretail,codigo,True,Sylviorthorhynchus desmursii,demwir1,nombre_ingles,,,True,Sylviorthorhynchus desmursii,nombre_v3
+Systellura decussata,Chotacabras Ñañarca Chico,Systellura decussata_Tschudi's Nightjar,nombre,False,Quechuavis decussata,bawnig3,codigo_via_2.4,,,True,Quechuavis decussata,nombre_v3
+Systellura longirostris,Chotacabras Ñañarca Grande,Systellura longirostris_Band-winged Nightjar,nombre,False,Systellura longirostris,bawnig1,nombre,,,True,Systellura longirostris,nombre
+Tachuris rubrigastra,Sietecolores,Tachuris rubrigastra_Many-colored Rush Tyrant,nombre,False,Tachuris rubrigastra,mcrtyr1,nombre,,,True,Tachuris rubrigastra,nombre
+Tachycineta leucopyga,Golondrina Chilena,Tachycineta leucopyga_Chilean Swallow,nombre,False,Tachycineta leucopyga,chiswa1,nombre,,,True,Tachycineta leucopyga,nombre
+Tachyeres patachonicus,Quetro Volador,Tachyeres patachonicus_Flying Steamer-Duck,nombre,False,Tachyeres patachonicus,flystd1,nombre,,,True,Tachyeres patachonicus,nombre
+Tachyeres pteneres,Quetro Austral,,no_existe_en_2.4,False,Tachyeres pteneres,flistd1,nombre,,,True,Tachyeres pteneres,nombre
+Thalassarche chrysostoma,Albatros Cabecigrís,,no_existe_en_2.4,False,Thalassarche chrysostoma,gyhalb,nombre,,,False,,sin_par
+Thalassarche melanophris,Albatros Ojeroso,Thalassarche melanophris_Black-browed Albatross,nombre,False,Thalassarche melanophris,bkbalb,nombre,,,True,Thalassarche melanophris,nombre
+Thalassarche salvini,Albatros de Salvin,,no_existe_en_2.4,False,Thalassarche salvini,salalb1,nombre,,,True,Thalassarche salvini,nombre
+Thalasseus elegans,Charrán Elegante,Thalasseus elegans_Elegant Tern,nombre,False,Thalasseus elegans,eleter1,nombre,,,True,Thalasseus elegans,nombre
+Thaumastura cora,Colibrí Cora,,no_existe_en_2.4,False,Thaumastura cora,pershe2,nombre,,,True,Thaumastura cora,nombre
+Theristicus melanopis,Bandurria Austral,Theristicus melanopis_Black-faced Ibis,nombre,False,Theristicus melanopis,bkfibi1,nombre,,,True,Theristicus melanopis,nombre
+Thinocorus orbignyianus,Agachona Mediana,Thinocorus orbignyianus_Gray-breasted Seedsnipe,nombre,False,Thinocorus orbignyianus,gybsee1,nombre,,,True,Thinocorus orbignyianus,nombre
+Thinocorus rumicivorus,Agachona Chica,Thinocorus rumicivorus_Least Seedsnipe,nombre,False,Thinocorus rumicivorus,leasee1,nombre,,,True,Thinocorus rumicivorus,nombre
+Tinamotis pentlandii,Kiula Andina,Tinamotis pentlandii_Puna Tinamou,nombre,False,Tinamotis pentlandii,puntin1,nombre,,,True,Tinamotis pentlandii,nombre
+Tringa flavipes,Archibebe Patigualdo Chico,Tringa flavipes_Lesser Yellowlegs,nombre,False,Tringa flavipes,lesyel,nombre,,,True,Tringa flavipes,nombre
+Tringa melanoleuca,Archibebe Patigualdo Grande,Tringa melanoleuca_Greater Yellowlegs,nombre,False,Tringa melanoleuca,greyel,nombre,,,True,Tringa melanoleuca,nombre
+Troglodytes aedon,Chochín Criollo Sureño,Troglodytes aedon_House Wren,nombre,False,Troglodytes musculus,houwre4,division_resuelta_por_geo,,,True,Troglodytes aedon,nombre
+Turdus chiguanco,Mirlo Chiguanco,Turdus chiguanco_Chiguanco Thrush,nombre,False,Turdus chiguanco,chithr1,nombre,,,True,Turdus chiguanco,nombre
+Turdus falcklandii,Zorzal Patagón,Turdus falcklandii_Austral Thrush,nombre,False,Turdus falcklandii,austhr1,nombre,,,True,Turdus falcklandii,nombre
+Tyto alba,Lechuza Común Americana,Tyto alba_Barn Owl,nombre,False,Tyto alba,brnowl,nombre,Tyto furcata,Tyto furcata,True,Tyto alba,nombre
+Tyto furcata,Lechuza Común Americana,Tyto alba_Barn Owl,codigo,True,Tyto alba,brnowl,manual,Tyto alba,Tyto alba,True,Tyto furcata,nombre
+Upucerthia albigula,Bandurrita de Arica,,no_existe_en_2.4,False,Upucerthia albigula,whtear1,nombre,,,True,Upucerthia albigula,nombre
+Upucerthia dumetaria,Bandurrita Común,Upucerthia dumetaria_Scale-throated Earthcreeper,nombre,False,Upucerthia dumetaria,sctear1,nombre,,,True,Upucerthia dumetaria,nombre
+Upucerthia saturatior,Bandurrita Saturada,Upucerthia saturatior_Patagonian Forest Earthcreeper,nombre,False,Upucerthia saturatior,pafear1,nombre,,,True,Upucerthia saturatior,nombre
+Upucerthia validirostris,Bandurrita Ocrácea,Upucerthia validirostris_Buff-breasted Earthcreeper,nombre,False,Upucerthia validirostris,bubear2,nombre,,,True,Upucerthia validirostris,nombre
+Vanellus chilensis,Avefría Tero,Vanellus chilensis_Southern Lapwing,nombre,False,Vanellus chilensis,soulap1,nombre,,,True,Vanellus chilensis,nombre
+Vanellus resplendens,Avefría Andina,Vanellus resplendens_Andean Lapwing,nombre,False,Vanellus resplendens,andlap1,nombre,,,True,Vanellus resplendens,nombre
+Veniliornis lignarius,Pico Bataraz Grande,Dryobates lignarius_Striped Woodpecker,codigo,True,Veniliornis lignarius,strwoo6,nombre,,,True,Dryobates lignarius,nombre_2.4
+Volatinia jacarina,Semillero Volatinero,Volatinia jacarina_Blue-black Grassquit,nombre,False,Volatinia jacarina,blbgra1,nombre,,,True,Volatinia jacarina,nombre
+Vultur gryphus,Cóndor Andino,,no_existe_en_2.4,False,Vultur gryphus,andcon1,nombre,,,True,Vultur gryphus,nombre
+Xenospingus concolor,Yal Picofino,,no_existe_en_2.4,False,Xenospingus concolor,slbfin3,nombre,,,True,Xenospingus concolor,nombre
+Zenaida auriculata,Zenaida Torcaza,Zenaida auriculata_Eared Dove,nombre,False,Zenaida auriculata,eardov1,nombre,,,True,Zenaida auriculata,nombre
+Zenaida meloda,Zenaida Peruana,Zenaida meloda_West Peruvian Dove,nombre,False,Zenaida meloda,wepdov1,nombre,,,True,Zenaida meloda,nombre
+Zonotrichia capensis,Chingolo Común,Zonotrichia capensis_Rufous-collared Sparrow,nombre,False,Zonotrichia capensis,rucspa1,nombre,,,True,Zonotrichia capensis,nombre

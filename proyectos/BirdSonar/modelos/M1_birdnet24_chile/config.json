@@ -1,0 +1,11 @@
+{
+  "experimento": "M1",
+  "modelo_base": "BirdNET 2.4 (TFLite FP32, paquete birdnet 1.6)",
+  "filtro": "geomodelo 2.4, puntaje >= 0.03 en alguna celda de 0.25° de Chile y alguna semana",
+  "clases_filtro": 751,
+  "agregacion": "media",
+  "ventana_s": 3,
+  "division": "manifest_descarga.csv (26 nov, por grabador, 70/15/15 en minutos)",
+  "entrenamiento": "ninguno",
+  "licencia_pesos": "CC BY-NC-SA 4.0 (BirdNET 2.4)"
+}

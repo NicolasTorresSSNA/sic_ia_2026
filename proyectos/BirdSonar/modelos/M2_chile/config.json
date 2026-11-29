@@ -1,0 +1,22 @@
+{
+ "experimento": "M2",
+ "variante": "chile",
+ "fecha": "2026-11-29 00:29",
+ "base": "BirdNET 2.4 (embeddings de 1024 del notebook 03)",
+ "manifiesto": "manifest_descarga.csv (división 26 nov)",
+ "datos_entrenamiento": "entrenamiento de Chile",
+ "min_grabaciones_por_clase": 3,
+ "clases": 133,
+ "configuracion": {
+  "inicio": "2.4",
+  "lam": 0.1,
+  "ventanas": "todas",
+  "epocas": 2,
+  "optimizador": "Adam, lr 1e-3, lote 1024"
+ },
+ "umbral_con_ave": 0.1,
+ "pesos": "grabación y especie balanceadas",
+ "seleccion": "validación chilena (completa), F1 macro y luego top-1",
+ "agregacion": "media",
+ "semilla": 2026
+}
