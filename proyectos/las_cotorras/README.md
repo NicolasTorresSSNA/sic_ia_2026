@@ -38,12 +38,12 @@ La tabla completa está en [`modelos/resultados.csv`](modelos/resultados.csv).
 ## Estructura
 
 ```
-BirdSonar/
+las_cotorras/
 ├── SIC_IA_Capstone_Plan_de_Accion.docx   Plan de Acción (plantilla del curso)
 ├── LogoTeam_bird-ai-1024.png             Logo del equipo
 ├── notebooks/                            Todo el código, en orden de ejecución
 ├── data/
-│   ├── metadata/                         Inventario, manifiesto (división), lista Chile, equivalencias
+│   ├── metadata/                         Inventario, manifiesto (división), lista Chile, equivalencias, exclusiones
 │   ├── referencias/                      Filtro geográfico de Chile (las etiquetas de los modelos base no se publican)
 │   ├── embeddings/                       (no publicada) Embeddings de BirdNET 2.4 por especie
 │   └── idea-inicial-descartada/          (no publicada) Exploración de octubre
@@ -69,13 +69,32 @@ BirdSonar/
 
 ## Cómo reproducir
 
-1. Python 3.14 con `numpy`, `pandas`, `scipy`, `soundfile`, `scikit-learn`, `onnxruntime`, `birdnet` 1.6 y `ai-edge-litert` (el notebook 05b usa un entorno aparte con Python 3.12 y TensorFlow 2.21).
-2. Obtener una API key de Xeno-canto en <https://xeno-canto.org/account> y dejarla en la variable de entorno `XENO_CANTO_API_KEY` (o en un `.env`, que está ignorado por git). **Nunca escribirla en un notebook.**
-3. Definir `BIRDSONAR_DATA` con la carpeta donde irán los audios, los embeddings y los modelos base (por defecto `D:/Proyectos/BirdSonar`). Los notebooks encuentran la raíz del proyecto subiendo desde la carpeta actual, o desde `BIRDSONAR_PROYECTO`.
-4. Correr los notebooks en orden. Si solo se quieren usar las cabezas ya entrenadas, basta con bajar BirdNET 2.4 (ver [`modelos/README.md`](modelos/README.md)).
+El repositorio trae todo lo que los notebooks leen y no pueden regenerar (manifiesto, lista Chile, equivalencias, exclusiones y filtro geográfico), así que al clonarlo se pueden correr en cadena. Lo pesado (audios, embeddings y modelos base) lo bajan o lo calculan los mismos notebooks.
+
+**1. Ajustar las rutas a tu equipo.** Los notebooks no tienen rutas fijas en el código: usan dos variables de entorno.
+
+| Variable | Para qué | Si no se define |
+|---|---|---|
+| `BIRDSONAR_DATA` | Carpeta para lo pesado: `audio/` (~31 GB), `embeddings/` (caché por grabación), `modelos/base/` y `predicciones/` | `D:/Proyectos/BirdSonar`, la ruta del equipo, que **casi seguro hay que cambiar** |
+| `BIRDSONAR_PROYECTO` | Raíz de esta carpeta (la que contiene `notebooks/` y `data/`) | Se encuentra sola subiendo desde la carpeta donde se abre el notebook |
+
+Se pueden definir en el sistema o al comienzo de cada notebook, antes de la celda de rutas, por ejemplo `os.environ["BIRDSONAR_DATA"] = "C:/datos/birdsonar"`. La columna `archivo` del manifiesto es relativa a `BIRDSONAR_DATA`, así que los audios quedan bien ubicados en cualquier carpeta.
+
+**2. Instalar el entorno.** Python 3.14 con `numpy`, `pandas`, `scipy`, `soundfile`, `scikit-learn`, `onnxruntime`, `birdnet` 1.6 y `ai-edge-litert`. El notebook 05b, que solo verifica Perch, usa un kernel aparte con Python 3.12 y TensorFlow 2.21; se puede saltar.
+
+**3. Conseguir una API key de Xeno-canto** en <https://xeno-canto.org/account> y dejarla en la variable de entorno `XENO_CANTO_API_KEY` (o en un `.env`, que está ignorado por git). **Nunca escribirla en un notebook.** La necesita el notebook 02 para bajar los audios.
+
+**4. Correr los notebooks en orden:**
+
+- `01` es opcional: el inventario y el manifiesto ya vienen en `data/metadata/`. Si se corre, vuelve a consultar Xeno-canto, pero mantiene las grabaciones elegidas (`CONGELAR_SELECCION = True`).
+- `01b` baja las etiquetas de los modelos base a `data/referencias/`, que necesitan los notebooks 04 a 09. Hay que correrlo al menos una vez.
+- `02` baja los audios (14,7 h a 1 solicitud por segundo; es reanudable) y `03` calcula los embeddings (también reanudable). Son los pasos largos.
+- `05`, `06`, `07` y `09` entrenan y evalúan; cada uno carga el arnés `04` con `%run`, así que `04` no se corre aparte. `08` genera los sintéticos que usa `09` y necesita las clases de M2-Chile (`modelos/M2_chile/clases.txt`, ya incluidas).
+
+Si solo se quieren usar las cabezas ya entrenadas, basta con BirdNET 2.4 para calcular los embeddings (ver [`modelos/README.md`](modelos/README.md)).
 
 ## Créditos y licencias
 
 - Grabaciones: [Xeno-canto](https://xeno-canto.org); cada audio conserva la licencia y el crédito de su autor (columnas del manifiesto).
-- BirdNET 2.4: Kahl, S., Wood, C. M., Eibl, M., & Klinck, H. (2021). BirdNET: A deep learning solution for avian diversity monitoring. *Ecological Informatics*, 61, 101236. Licencia CC BY-NC-SA 4.0: las cabezas de M1 y M2 derivan de él, así que este proyecto **no tiene uso comercial**.
+- BirdNET 2.4: Kahl, S., Wood, C. M., Eibl, M., & Klinck, H. (2021). BirdNET: A deep learning solution for avian diversity monitoring. *Ecological Informatics*, 61, 101236. Licencia CC BY-NC-SA 4.0: las cabezas de M1, M2 y M3 derivan de él, así que este proyecto **no tiene uso comercial**.
 - BirdNET+ V3.0 (Apache 2.0) y Perch 2.0 de Google (Apache 2.0).
