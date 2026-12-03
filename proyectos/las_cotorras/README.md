@@ -2,7 +2,7 @@
 
 # BirdSonar
 
-**Identificación de aves de Chile por su canto.** Proyecto final (capstone) del módulo de Inteligencia Artificial del Samsung Innovation Campus 2026, equipo **Las Cotorras**: Nicolás Torres (líder), <Integrante> y <Integrante>.
+**Identificación de aves de Chile por su canto.** Proyecto final (capstone) del módulo de Inteligencia Artificial del Samsung Innovation Campus 2026, equipo **Las Cotorras**: Nicolás Torres (líder), <Integrante> y Noemi Calabuig.
 
 BirdSonar recibe una grabación y responde qué ave está cantando. La idea es que cualquier persona pueda usarla en terreno (por ejemplo, para saber qué buscar con la cámara) y que sirva de apoyo al monitoreo de biodiversidad, incluida la detección de especies introducidas como la cotorra argentina (*Myiopsitta monachus*). El trabajo sigue la metodología CRISP-DM y se apoya en *transfer learning*: en vez de entrenar una red desde cero, usamos los *embeddings* de BirdNET 2.4 y entrenamos encima una cabeza propia.
 
