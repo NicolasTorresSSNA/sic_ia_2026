@@ -2,7 +2,7 @@
 
 Equipo Las Cotorras · SIC 2026 IA · Pablo Rojas · 27 y 28 nov 2026
 
-Código: `notebooks/08_datos_sinteticos.ipynb`, para correr en el PC de Nicolás, donde ya están los audios. Instrucciones paso a paso y resumen de las decisiones: `docs/LEEME_datos_sinteticos.txt`. Lista de especies: `data/metadata/especies_sinteticos.csv`. Manifiesto de los archivos generados: `data/metadata/manifest_sinteticos.csv`.
+Código: `notebooks/08_datos_sinteticos.ipynb`, para correr donde estén los audios. Instrucciones paso a paso y resumen de las decisiones: `docs/LEEME_datos_sinteticos.txt`. Lista de especies: `data/metadata/especies_sinteticos.csv`. Manifiesto de los archivos generados: `data/metadata/manifest_sinteticos.csv`.
 
 ## Para qué
 
@@ -31,7 +31,7 @@ B contradice la regla de "menos de 3 grabaciones, fuera": con 1 o 2 grabaciones 
 2. **Línea de tiempo.** La duración se sortea entre 18 y 36 s (promedio 27). Se ordenan trozos con canto de hasta 9 s del ancla y de hasta 2 grabaciones más de la especie, de preferencia de otro grabador, con pausas de 0,3 a 2,5 s y fundidos de 50 ms.
 3. **Variaciones** (cada una con probabilidad 0,5): tono de ±1 semitono y velocidad de ±10 % (librosa), y un filtro de ecualización de ±6 dB entre 500 Hz y 8 kHz.
 4. **Fondo** (con probabilidad 0,8): ventanas sin aves claras (puntaje máximo < 0,05 entre las 751 clases de Chile) de grabaciones chilenas de entrenamiento de **otras** especies, mezcladas con una relación señal/ruido de 3 a 20 dB.
-5. **Salida:** pico entre −6 y −1 dBFS; MP3 mono de 48 kHz a ~192 kbps en `D:/Proyectos/BirdSonar/audio_sintetico/<Especie>/S<id>.mp3`.
+5. **Salida:** pico entre −6 y −1 dBFS; MP3 mono de 48 kHz a ~192 kbps en `BIRDSONAR_DATA/audio_sintetico/<Especie>/S<id>.mp3`.
 
 Cada archivo tiene su propia semilla, así que repetir la corrida da los mismos archivos. Los ID son `90.000.000 + índice de la especie × 1000 + j × 10 + (k − 1)` y no chocan con los de Xeno-canto. El manifiesto anota el grupo, `k`, el ancla, las fuentes, su grabador, el método de detección, el fondo y todos los parámetros.
 
@@ -60,9 +60,31 @@ Se corrió el notebook completo, en 50 minutos, con librosa 1.0 en Python 3.14. 
 - **Archivos:** 3.703 sintéticos, 3.559 de A y 144 de B, con 27,8 h en total y 27,0 s en promedio. Todos son de 48 kHz y mono, ninguno tiene NaN ni silencio, y cada especie tiene exactamente sus `n_sinteticos`.
 - **Fuentes:** se usaron 1.249 grabaciones reales, ninguna de fuera de Chile-entrenamiento ni de validación o prueba.
 - **Dónde quedó cada cosa:**
-  - audios en `D:/Proyectos/BirdSonar/audio_sintetico/` (2,3 GB);
-  - caché `.npy` en `D:/Proyectos/BirdSonar/embeddings/birdnet24_sint/`;
+  - audios en `BIRDSONAR_DATA/audio_sintetico/` (2,3 GB);
+  - caché `.npy` en `BIRDSONAR_DATA/embeddings/birdnet24_sint/`;
   - paquetes por especie en `data/embeddings/birdnet24_sint/` (144 `.npz`, 67 MB, en Drive);
   - manifiesto en `data/metadata/manifest_sinteticos.csv`.
 - **Control del paso 7:** BirdNET 2.4 deja la especie en su top-3 en el 87,8 % de las grabaciones reales y en el 85,0 % de los sintéticos. En 12 especies cae 30 puntos o más. Las mayores caídas son *Podiceps occipitalis*, *Fulica rufifrons*, *F. armillata*, *Sicalis lebruni* y *Rallus antarcticus*.
-- **Escucha (paso 8, agregado por Nicolás):** la lista `D:/Proyectos/BirdSonar/escucha_sinteticos/lista_escucha.html` se abre en el navegador. Pone primero 24 sintéticos de esas 12 especies, elegidos entre los que BirdNET no reconoce, y después la muestra al azar de 79. Cada sintético va al lado de su original y hay una casilla para marcar los que se descartan. La escucha se hizo el 28 nov: 20 descartes (16 de A y 4 de B) quedaron en `DESCARTAR`, así que M3 usa 3.683 sintéticos.
+- **Escucha (paso 8, agregado por Nicolás):** la lista `BIRDSONAR_DATA/escucha_sinteticos/lista_escucha.html` se abre en el navegador. Pone primero 24 sintéticos de esas 12 especies, elegidos entre los que BirdNET no reconoce, y después la muestra al azar de 79. Cada sintético va al lado de su original y hay una casilla para marcar los que se descartan. La escucha se hizo el 28 nov: 20 descartes (16 de A y 4 de B) quedaron en `DESCARTAR`. El 29 nov se sumaron los 5 sintéticos de bandurria cuyo canto salía de XC783602, grabación excluida del entrenamiento porque no se oye el ave. M3 usa 3.678 sintéticos.
+
+## Versión Mundo para M3-Mundo+ (notebook 08b, 29–30 nov)
+
+M3-Mundo+ parte de M2-Mundo, que entrena con las grabaciones de Chile y del resto del mundo. Por eso los grupos y los sintéticos se recalcularon con ese criterio en un notebook aparte, `notebooks/08b_datos_sinteticos_mundo.ipynb`. El 08 quedó intacto.
+
+- **Grupos:** se cuentan las grabaciones de entrenamiento de Chile y del mundo, en todas las especies de la Lista Chile que tienen al menos una. El grupo A son las que tienen 3 o más: 261 especies con 7.853 reales, y coincide exactamente con las clases de M2-Mundo. El grupo B son las que tienen 1 o 2: 36 especies con 58 reales. No se limitó a las evaluables, que en B es solo *Nothoprocta perdicaria*.
+- **Cantidades:** son las mismas reglas del 08, es decir A 1:3, B 1:9 y un tope de 200 grabaciones por especie entre reales y sintéticas. El objetivo es 14.051 sintéticos para A y 522 para B.
+- **Reutilización:** los sintéticos del 08 que no fueron descartados se reutilizan cuando su `k` cabe en la proporción de su grupo Mundo, sin pasar del objetivo de la especie. Son 3.583, que conservan su ID 90M y su archivo, con `reutilizado = True` y su grupo anterior en `grupo_08`. Se generaron 10.991 nuevos, con IDs `91.000.000 + índice·10.000 + j·10 + (k − 1)`.
+- **Regla nueva, solo en el 08b:**
+  - El canto sale de cualquier grabación de entrenamiento, chilena o del resto del mundo. Los nuevos usan 6.355 grabaciones de canto, 5.458 de ellas del resto del mundo.
+  - El fondo sigue saliendo solo de grabaciones de entrenamiento chilenas: 1.005 grabaciones con 8.619 ventanas.
+  - Nada sale de validación ni de prueba; el notebook lo verifica con asserts.
+- **Anclas de los nuevos:** primero se usan las grabaciones sin sintéticos reutilizados, por rondas `k = 1, 2, …`. Después se llenan los `k` libres de las que ya tenían reutilizados, que son los cupos que dejaron los descartes de la escucha del 08. La primera corrida no tenía este relleno y dejó 11 especies con 1 o 2 sintéticos menos. Se corrigió el 30 nov y ahora el paso 4 falla si alguna especie queda incompleta.
+- **Resultado:** 14.574 sintéticos, todos de 48 kHz y mono, con 109,1 h en total y 27,0 s en promedio. Las 297 especies tienen exactamente su cantidad. La corrida tomó unas 3 h en el equipo de Nicolás.
+- **Dónde quedó cada cosa:**
+  - audios nuevos en `BIRDSONAR_DATA/audio_sintetico_mundo/` (6,7 GB); los reutilizados siguen en `audio_sintetico/`;
+  - caché `.npy` en `BIRDSONAR_DATA/embeddings/birdnet24_sint_mundo/`;
+  - paquetes por especie en `data/embeddings/birdnet24_sint_mundo/` (297 `.npz` con reutilizados y nuevos, 262 MB, en Drive);
+  - lista de especies en `data/metadata/especies_sinteticos_mundo.csv`;
+  - manifiesto en `data/metadata/manifest_sinteticos_mundo.csv`.
+- **Control (paso 7, solo los nuevos):** BirdNET 2.4 deja la especie en su top-3 en el 86,5 % de las grabaciones reales y en el 83,2 % de los sintéticos. En 19 especies cae 30 puntos o más.
+- **Escucha:** se hace con `BIRDSONAR_DATA/escucha_sinteticos/lista_escucha_mundo.html`, que trae 164 sintéticos nuevos: 37 de las 19 especies prioritarias y 127 al azar. Los descartes se anotan en `DESCARTAR` del 08b. Los reutilizados no se descartan aquí, porque ya pasaron la escucha del 08. Nicolás la revisó completa el 30 nov y descartó 18. Uno de ellos, S93660620, salía de XC881240, una grabación de ñañarca (*Systellura longirostris*, Colombia) que es silencio digital: pico de −118 dBFS en 207 s y BirdNET ≤ 0,0002 en todas sus ventanas. Se excluyó en `grabaciones_excluidas.csv`, y como al sacarla cambian los índices de anclaje de la especie, sus 102 sintéticos nuevos se regeneraron. El respaldo quedó en `BIRDSONAR_DATA/respaldo_sint_nanarca_881240/`. Los otros 17 descartes quedaron en `DESCARTAR`, así que M3-Mundo+ usa 14.557 sintéticos.

@@ -50,7 +50,7 @@ Esto deja dos preguntas atractivas para la presentación: *¿conviene ajustar to
 
 ### Revisión del análisis hecho con la IA de Google
 
-Revisamos punto por punto el documento [GoogleIA-analisis_bioacustica_aves_chile_perch2.md](GoogleIA-analisis_bioacustica_aves_chile_perch2.md) contra las fuentes primarias.
+Revisamos punto por punto el documento `GoogleIA-analisis_bioacustica_aves_chile_perch2.md` (nota interna, no publicada) contra las fuentes primarias.
 
 | Afirmación | Veredicto | Detalle |
 |---|---|---|
@@ -72,7 +72,7 @@ Revisamos punto por punto el documento [GoogleIA-analisis_bioacustica_aves_chile
 
 ### 3.1 Qué dicen los datos reales de Chile
 
-El 24 nov corrimos `notebooks/01_inventario_xc.ipynb`, que trae solo metadatos y deja el resultado en `D:\Proyectos\BirdSonar\metadata\` (`inventario_especies.csv` y `manifest_descarga.csv`). Xeno-canto tiene **4.631 grabaciones de aves de Chile, de 308 especies** (309 si se cuenta "Sonus naturalis", que son paisajes sonoros). Al exigir calidad A/B y excluir las licencias ND quedan **2.523 grabaciones chilenas**. El filtro ND pesa mucho: el 38 % de las grabaciones chilenas tiene esa licencia. Para las mismas 308 especies hay **36.872 grabaciones en el mundo**.
+El 24 nov corrimos `notebooks/01_inventario_xc.ipynb`, que trae solo metadatos y deja el resultado en `BIRDSONAR_DATA/metadata\` (`inventario_especies.csv` y `manifest_descarga.csv`). Xeno-canto tiene **4.631 grabaciones de aves de Chile, de 308 especies** (309 si se cuenta "Sonus naturalis", que son paisajes sonoros). Al exigir calidad A/B y excluir las licencias ND quedan **2.523 grabaciones chilenas**. El filtro ND pesa mucho: el 38 % de las grabaciones chilenas tiene esa licencia. Para las mismas 308 especies hay **36.872 grabaciones en el mundo**.
 
 **Criterio de viabilidad.** Una especie es entrenable si tiene un mínimo de grabaciones y de minutos **en total** (A/B y sin ND), medido **antes de dividir** en conjuntos (decisión del equipo, 26 nov: es más intuitivo y no depende del sorteo). En la perspectiva Chile se cuentan solo las grabaciones chilenas; en la Mundo, las chilenas más las del resto del mundo elegidas (hasta 200). El equipo partió de **≥ 20 grabaciones y ≥ 50 min** (20 × 2,5 min, Clase 21), pero ese supuesto no calza con Xeno-canto: la duración mediana real es de **22 s** y solo el 4 % dura 2,5 min o más. **El criterio de trabajo pasa a ser ≥ 20 grabaciones y ≥ 30 min**, y el notebook marca los cuatro criterios para **elegir el mejor probando el modelo**. Esa elección se hace con el conjunto de **validación**, no con la prueba, para no contaminarla.
 
@@ -230,68 +230,125 @@ El filtro sube unos 7 puntos el acierto. La última fila responde solo nuestras 
 - **Clases:** cada variante aprende las especies de la Lista Chile con al menos 3 grabaciones de entrenamiento en sus propios datos. Es la clase "pocos ejemplos", que el equipo confirmó el 28 nov. Son 261 especies en M2-Mundo y 133 en M2-Chile. Solo con el criterio de trabajo, M2 cubriría 33 de las 70 especies evaluables. Los resultados se informan también por grupo.
 - **Pares que 2.4 junta** (regla del equipo, sección 3.4): solo cambia M2-Chile. *Numenius phaeopus* (2 grabaciones) entra como *N. hudsonicus* y *Tyto alba* (1) como *T. furcata*. M2-Mundo tiene las 10 especies como clase y las separa.
 - **La cabeza parte de los pesos de 2.4.** Es una capa softmax cuyos pesos iniciales son las filas de la capa de salida de 2.4 para nuestras especies (las 36 sin clase en 2.4 parten en cero). Se ajusta con Adam y una penalización que la mantiene cerca de 2.4. Una cabeza entrenada desde cero (logística o red de 512) quedó en ~74–79 % de top-1 en la validación, contra ~85 % partiendo de 2.4, y se sobreajusta rápido.
-- **Barrido:** probó λ (0,001 / 0,01 / 0,1), épocas (0 a 10), y todas las ventanas o solo las que 2.4 oye con algún ave. Se eligió:
-  - M2-Mundo: λ 0,01, solo ventanas con ave, 7 épocas. Validación: top-1 85,7 %, F1 0,869; el punto de partida era 84,9 % / 0,834.
-  - M2-Chile: λ 0,01, todas las ventanas, 8 épocas. Validación: 83,8 % / 0,766; partida 82,4 % / 0,740.
+- **Barrido:** probó λ (0,001 / 0,01 / 0,1), épocas (0 a 10), y todas las ventanas o solo las que 2.4 oye con algún ave. Se eligió (corrida del 30 nov, sin XC783602 ni XC881240):
+  - M2-Mundo: λ 0,01, solo las ventanas con ave, 7 épocas. Validación: top-1 85,7 %, F1 0,869; el punto de partida era 84,9 % / 0,834.
+  - M2-Chile: λ 0,1, todas las ventanas, 2 épocas. Validación: 85,2 % / 0,764; partida 82,4 % / 0,740.
 
-  En cada variante, las mejores configuraciones quedan a menos de 0,005 de F1 entre sí, que es ruido de validación. Se nota en M2-Chile: al sacar *L. spiloptera* de la validación (una grabación), la elección pasó de λ 0,1 y 5 épocas a λ 0,01 y 8 épocas (F1 0,766 frente a 0,764), y eso le bajó la prueba no vista de 73,1 % a 68,3 % (7 grabaciones). Se mantiene la regla de no elegir con la prueba.
+  En cada variante, las mejores configuraciones quedan a menos de 0,005 de F1 entre sí, que es ruido de validación, y la elección cambia con cualquier cambio mínimo de datos. Al sacar *L. spiloptera* de la validación (una grabación), M2-Chile pasó de 73,1 % a 68,3 % en la prueba no vista; al sacar XC783602 del entrenamiento (una grabación de 1.407), volvió a 72,4 %. Al sacar XC881240 (silencio digital, 1 de 8.093 grabaciones de entrenamiento de Chile + mundo), M2-Mundo pasó de λ 0,1 con todas las ventanas (F1 de validación 0,870) a λ 0,01 con ventanas con ave (0,869, que no cambió porque esa grabación no tenía ventanas con ave). En la prueba, la completa bajó de 81,3 % a 80,0 % (7 grabaciones) y la no vista subió de 81,4 % a 82,1 % (1). Se mantiene la regla de no elegir con la prueba.
 
 | Prueba chilena | No vista (145 grab., 27 esp.) | Completa (555 grab., 70 esp.) |
 |---|---|---|
 | **M1, solo especies de la app (233 clases) = modelo a batir** | top-1 83,4 % · top-3 93,1 % · F1 0,850 | top-1 80,5 % · top-3 91,9 % · F1 0,801 |
 | **M2-Mundo** (261 clases) | top-1 82,1 % · top-3 91,0 % · F1 0,868 | top-1 80,0 % · top-3 89,7 % · F1 0,814 |
-| **M2-Chile** (133 clases) | top-1 68,3 % · top-3 77,2 % · F1 0,695 (24 sin clase) | top-1 76,4 % · top-3 84,3 % · F1 0,694 (55 sin clase) |
+| **M2-Chile** (133 clases) | top-1 72,4 % · top-3 78,6 % · F1 0,720 (24 sin clase) | top-1 76,4 % · top-3 84,5 % · F1 0,688 (55 sin clase) |
 | M1, filtro Chile (751 clases) | top-1 80,7 % · F1 0,839 | top-1 78,2 % · F1 0,800 |
 | M0, V3.0 + filtro Chile | top-1 74,5 % · F1 0,734 | top-1 76,6 % · F1 0,790 |
 
-**Lectura.** En top-1, la métrica principal, M2-Mundo todavía no le gana al modelo a batir: queda 1,3 puntos abajo en la prueba no vista (2 grabaciones) y 0,5 en la completa (3 grabaciones). Es un empate. En F1 macro sí lo supera (0,868 frente a 0,850 y 0,814 frente a 0,801), porque acierta mejor las especies menos frecuentes. M2-Chile pierde sobre todo porque no tiene clase para las especies sin grabaciones chilenas de entrenamiento. Por grupo, en la prueba completa:
+**Lectura.** En top-1, la métrica principal, M2-Mundo empata con el modelo a batir: queda 1,4 puntos abajo en la prueba no vista (2 grabaciones) y 0,5 abajo en la completa (3 grabaciones). En F1 macro lo supera (0,868 frente a 0,850 y 0,814 frente a 0,801), porque acierta mejor las especies menos frecuentes. M2-Chile pierde sobre todo porque no tiene clase para las especies sin grabaciones chilenas de entrenamiento. Por grupo, en la prueba completa:
 
 | Variante | Criterio de trabajo (33 esp., 312 grab.) | Pocos ejemplos (37 esp., 243 grab.) |
 |---|---|---|
 | M2-Mundo | top-1 81,7 % | top-1 77,8 % |
-| M2-Chile | top-1 81,7 % | top-1 69,5 % |
+| M2-Chile | top-1 83,7 % | top-1 67,1 % |
 
-En las especies con datos suficientes, M2-Chile iguala a M2-Mundo: suman los mismos aciertos, aunque no en las mismas grabaciones (difieren en 38). Con las 133 clases en común, empatan en la prueba chilena (83,9 % M2-Chile frente a 83,7 % M2-Mundo), mientras que en la prueba del resto del mundo gana M2-Mundo (87,7 % frente a 84,4 %). Es una señal débil de "acento" regional y apoya la pregunta de M3: M2-Chile necesita más datos (sintéticos) en las especies escasas, no en las que ya tiene.
+En las especies con datos suficientes, M2-Chile iguala o supera levemente a M2-Mundo (6 grabaciones de diferencia). Con las 133 clases en común también empatan, tanto en la prueba chilena (84,4 % M2-Chile frente a 83,7 % M2-Mundo) como en la del resto del mundo (87,7 % ambos). La señal débil de "acento" regional que se veía el 28 nov (M2-Mundo 3 puntos arriba en la prueba mundial) desapareció al cambiar la configuración elegida, así que no hay evidencia de acento. M2-Chile necesita más datos en las especies escasas, no en las que ya tiene.
 
 **M3 — M2-Chile + datos ficticios creados por nosotros.** Responde la pregunta central del equipo: *¿los datos chilenos más datos sintéticos alcanzan o superan a los datos mundiales?* El audio sintético se genera por versiones:
 - v1: recortes chilenos mezclados con ruido de fondo (viento, agua, ciudad, otras aves) a distintos niveles de señal/ruido.
 - v2: cambios leves de tono (±1 semitono), velocidad (±10 %) y ecualización.
 - v3 (después de la presentación): mezclas de dos especies, cantos generados, etc.
 
-**Sintéticos generados el 28 nov** (notebook 08 de Pablo, corrido en el PC de Nicolás; detalle en [datos_sinteticos.md](datos_sinteticos.md)):
+**Sintéticos generados el 28 nov** (notebook 08 de Pablo, corrido en el equipo de Nicolás; detalle en [datos_sinteticos.md](datos_sinteticos.md)):
 - grupo A: 3.559 archivos para las 133 clases de M2-Chile, a 1:3, con 1:1 y 1:2 como subconjuntos;
 - grupo B: 144 archivos a 1:9 para 11 especies evaluables con 1–2 grabaciones chilenas, que forman la variante M3+.
 
 Falta la escucha de control antes de entrenar M3. Los audios sintéticos pasan por el mismo cálculo de embeddings del notebook 03 y se suman como filas extra de entrenamiento. Si sobra tiempo se corre también M3-Mundo. El material sintético **solo entra en entrenamiento**, se registra la proporción real:sintético (1:1 y 1:2), y M3 gana solo si mejora en la prueba real.
 
-**M3 hecho el 28 nov** (`notebooks/09_M3_sinteticos.ipynb`). Usa el mismo método que M2-Chile, más los sintéticos del notebook 08. La proporción real:sintético y la configuración se eligieron juntas con la validación chilena. Las cifras son de la segunda corrida, ya sin los 20 sintéticos descartados en la escucha (16 de A y 4 de B; quedan 3.683). Hay dos variantes:
-- **M3:** las 133 clases de M2-Chile más los sintéticos del grupo A. Se eligió 1:1, con λ 0,01, todas las ventanas y 2 épocas.
+**M3 hecho el 28 nov** (`notebooks/09_M3_sinteticos.ipynb`). Usa el mismo método que M2-Chile, más los sintéticos del notebook 08. La proporción real:sintético y la configuración se eligieron juntas con la validación chilena. Las cifras son de la corrida del 29 nov: sin los 25 sintéticos descartados (20 en la escucha y 5 cuyo canto salía de XC783602; quedan 3.678) y sin XC783602 en el entrenamiento. Hay dos variantes:
+- **M3:** las 133 clases de M2-Chile más los sintéticos del grupo A. Se eligió 1:3, con λ 0,1, todas las ventanas y 3 épocas.
 - **M3+:** suma las 11 especies del grupo B, con sus 1 o 2 grabaciones reales y 9 sintéticos por cada una. Se informa aparte, porque baja el mínimo a 1 grabación por clase.
 
 | Prueba chilena | No vista (145 grab., 27 esp.) | Completa (555 grab., 70 esp.) |
 |---|---|---|
 | **M1, solo especies de la app = modelo a batir** | top-1 83,4 % · top-3 93,1 % · F1 0,850 | top-1 80,5 % · top-3 91,9 % · F1 0,801 |
 | M2-Mundo | top-1 82,1 % · top-3 91,0 % · F1 0,868 | top-1 80,0 % · top-3 89,7 % · F1 0,814 |
-| M2-Chile | top-1 68,3 % · top-3 77,2 % · F1 0,695 | top-1 76,4 % · top-3 84,3 % · F1 0,694 |
-| **M3** (133 clases, 1:1) | top-1 69,0 % · top-3 79,3 % · F1 0,700 | top-1 75,9 % · top-3 84,3 % · F1 0,694 |
-| **M3+** (144 clases) | top-1 79,3 % · top-3 90,3 % · F1 0,828 | **top-1 81,1 % · top-3 91,2 % · F1 0,821** |
+| M2-Chile | top-1 72,4 % · top-3 78,6 % · F1 0,720 | top-1 76,4 % · top-3 84,5 % · F1 0,688 |
+| **M3** (133 clases, 1:3) | top-1 69,0 % · top-3 79,3 % · F1 0,700 | top-1 75,3 % · top-3 84,0 % · F1 0,688 |
+| **M3+** (144 clases) | top-1 81,4 % · top-3 91,7 % · F1 0,832 | top-1 81,3 % · top-3 92,3 % · F1 0,811 |
 
 **Lectura.**
-1. **Los sintéticos no mejoran las especies que ya tenían datos.** En la validación, las cuatro proporciones quedan empatadas (F1 entre 0,761 y 0,766; 1:0 y 1:1 en 0,766). En la prueba, M3 y M2-Chile también empatan: 69,0 % frente a 68,3 % en la no vista (1 grabación) y 75,9 % frente a 76,4 % en la completa. Con las 133 clases en común, M3 empata en la prueba chilena con M2-Chile y con M2-Mundo (83,5 %, 83,9 % y 83,7 %). En la prueba del resto del mundo, M3 queda entre los dos (84,7 %, contra 84,4 % de M2-Chile y 87,7 % de M2-Mundo).
-2. **Lo que sube el acierto es dar clase a las especies escasas.** M3+ acierta el 79,2 % de las 48 grabaciones de prueba del grupo B, que antes eran error seguro. Es el mejor modelo en la prueba completa: le gana al modelo a batir por 0,6 puntos de top-1 (3 grabaciones) y por 0,020 de F1. En la prueba no vista queda 4,1 puntos abajo (6 grabaciones).
+1. **Los sintéticos no mejoran las especies que ya tenían datos.** En la validación, las cuatro proporciones quedan empatadas (F1 entre 0,760 y 0,765; 1:0 en 0,764). En la prueba, M3 queda igual o algo bajo M2-Chile: 69,0 % frente a 72,4 % en la no vista (5 grabaciones) y 75,3 % frente a 76,4 % en la completa. Con las 133 clases en común, M3 tampoco gana: 83,1 % en la prueba chilena (M2-Chile 84,4 %, M2-Mundo 83,7 %) y 84,0 % en la del resto del mundo (87,7 % ambos).
+2. **Lo que sube el acierto es dar clase a las especies escasas.** M3+ acierta el 81,2 % de las 48 grabaciones de prueba del grupo B, que antes eran error seguro. En la prueba completa supera al modelo a batir por 0,8 puntos (4 grabaciones) y en la no vista queda 2,1 puntos abajo (3 grabaciones); M2-Mundo queda en 80,0 % y 82,1 %.
 3. **Control: casi toda la mejora de M3+ viene de las grabaciones reales del grupo B, no de sus sintéticos.** Se repitió M3+ sin sintéticos de B (1:0) y con 1:3:
 
 | Sintéticos de B | Validación F1 | No vista top-1 | Completa top-1 · F1 | Grupo B top-1 |
 |---|---|---|---|---|
-| 1:0 (solo reales) | 0,889 | 80,0 % | 79,8 % · 0,804 | 75,0 % |
-| 1:3 | 0,884 | 80,7 % | 82,3 % · 0,829 | 79,2 % |
-| 1:9 (M3+) | 0,882 | 79,3 % | 81,1 % · 0,821 | 79,2 % |
+| 1:0 (solo reales) | 0,885 | 77,9 % | 81,3 % · 0,816 | 75,0 % |
+| 1:3 | 0,883 | 78,6 % | 80,7 % · 0,823 | 81,2 % |
+| 1:9 (M3+) | 0,882 | 81,4 % | 81,3 % · 0,811 | 81,2 % |
 
 Los sintéticos suman a lo más unas 2 grabaciones en el grupo B, lo que está dentro del ruido. **Respuesta a la pregunta central:** con estos sintéticos (variantes v1 y v2), los datos chilenos no superan a los mundiales en las mismas especies, pero empatan en la prueba chilena. La mejora real viene de incluir como clase las especies con 1 o 2 grabaciones.
 
-**Cuánto ruido tienen estas cifras.** Sacar 20 de 3.703 sintéticos (0,5 %) movió M3+ en 1,4 puntos en la prueba completa (82,5 % → 81,1 %) y en 1,4 en la no vista (80,7 % → 79,3 %), porque cambió la configuración elegida en una validación casi empatada. Diferencias de 1 a 2 puntos entre modelos (5 a 10 grabaciones en la completa, 1 a 3 en la no vista) no deben leerse como victorias.
+**Cuánto ruido tienen estas cifras.** Cambios mínimos en los datos mueven la configuración elegida en una validación casi empatada, y con ella la prueba. Sacar 20 de 3.703 sintéticos (0,5 %) movió M3+ en 1,4 puntos en ambas pruebas; sacar después una grabación real de entrenamiento lo devolvió 2,1 puntos arriba en la no vista y cambió la configuración de las dos variantes de M2. El 30 nov, sacar XC881240 volvió a cambiar la configuración de M2-Mundo y movió su prueba completa 1,3 puntos. Diferencias de 1 a 2 puntos (5 a 10 grabaciones en la completa, 1 a 3 en la no vista) no deben leerse como victorias: **M1-app, M2-Mundo y M3+ están empatados en top-1**.
 
-**Hallazgo de la escucha: XC783602** (*Theristicus melanopis*, entrenamiento chileno, calidad B). En XC está declarada como *begging call* de un juvenil, no como el graznido típico del adulto, y fue grabada junto a la Carretera Austral. BirdNET 2.4 no le da a la bandurria más de 0,004 en ninguna de sus 14 ventanas; en 6 de ellas la clase más alta es "Engine" (hasta 0,58) y los últimos 15 s están casi en silencio. La calidad A–E de XC la pone quien sube la grabación, así que una "B" no garantiza que el ave se oiga bien. Además de servir de canto para 5 sintéticos de bandurria (90232010, 90232011, 90232012, 90232041, 90232051), sus tramos sin ave sirven de fondo para otros 17 sintéticos, que es un uso correcto. Pendiente decidir si se excluye del entrenamiento (afecta M2 y M3).
+**M3-Mundo+ (29–30 nov, propuesta del equipo).** Es M3+ con la base de M2-Mundo. Como esa base entrena con Chile y con el resto del mundo, los grupos y los sintéticos se recalcularon con ese criterio en el notebook 08b; el detalle está en `docs/datos_sinteticos.md`.
+
+- **Clases:** el grupo A Mundo son las 261 clases de M2-Mundo, cada una con al menos 3 grabaciones de entrenamiento entre Chile y mundo. El grupo B Mundo son 36 especies de la Lista Chile con 1 o 2, de las cuales solo *Nothoprocta perdicaria* es evaluable. M3-Mundo+ tiene así 297 clases y cubre las 70 especies evaluables.
+- **Sintéticos:** se usaron los criterios de M3+ (A 1:3, B 1:9, tope de 200). Se usan 14.557: 3.583 reutilizados del 08 y 10.974 nuevos, con canto de Chile o del mundo y fondo chileno; los 17 descartados de la escucha del 30 nov quedan fuera.
+- **Selección:** la validación chilena eligió λ 0,1, todas las ventanas y 2 épocas.
+- **Dónde quedó:** notebook `09b_M3_mundo_sinteticos.ipynb`, carpeta `modelos/M3_mundo/` y M3 `mundo_mas` en `resultados.csv`.
+- **Cifras:** son de la corrida del 30 nov, sin XC783602 ni XC881240 y sin los descartes.
+
+| Prueba chilena (top-1 · F1) | Clases | Validación | No vista (145 grab.) | Completa (555 grab.) | Grupo B de M3+ (completa, 48 grab.) |
+|---|---|---|---|---|---|
+| M1-app (modelo a batir) | 233 | — | **83,4 %** · 0,850 | 80,5 % · 0,801 | — |
+| M2-Mundo | 261 | 85,7 % · 0,869 | 82,1 % · 0,868 | 80,0 % · 0,814 | 68,8 % |
+| M3+ | 144 | — | 81,4 % · 0,832 | **81,3 %** · 0,811 | 81,2 % |
+| Control: 297 clases sin sintéticos | 297 | 86,3 % · 0,885 | 80,7 % · 0,848 | 79,6 % · 0,817 | 70,8 % |
+| **M3-Mundo+** | 297 | 86,3 % · 0,884 | 79,3 % · 0,846 | 81,1 % · **0,833** | 72,9 % |
+
+**Lectura.**
+
+- **Top-1:** M3-Mundo+ no supera al modelo a batir.
+  - En la prueba no vista es el más bajo del grupo de arriba: 115 aciertos, contra 121 de M1-app, 119 de M2-Mundo y 118 de M3+.
+  - En la completa queda segundo, con 450 aciertos: 1 menos que M3+, 3 más que M1-app y 6 más que M2-Mundo.
+  - Tiene el mejor F1 macro de la completa (0,833) y el mejor top-3 de la no vista (93,8 %).
+- **Costo de las clases nuevas:** las 35 clases B nuevas no se evalúan, pero compiten con las demás. Se llevan 7 de los 105 errores de la completa, por ejemplo 4 de *Pseudasthenes humicola* como *Asthenes arequipae*. Es el costo de que la app reconozca 36 especies más con 1 o 2 grabaciones reales.
+- **Aporte de los sintéticos:** frente al control sin sintéticos, suman 8 aciertos en la completa y restan 2 en la no vista, lo que está dentro del ruido.
+- **Grupo B de M3+:** el aporte es de 1 grabación de 48 (72,9 % contra 70,8 %), menos que los 9,6 puntos que aporta en M3+.
+- **Versión descartada:** la versión preliminar del 29 nov reutilizaba los sintéticos chilenos y tenía solo 262 clases (M2-Mundo + *N. perdicaria*). Llegaba a 83,4 % / 82,0 % precisamente porque no sumaba esas 35 clases.
+- **Conclusión:** M1-app, M2-Mundo, M3+ y M3-Mundo+ quedan empatados en top-1, con diferencias de 2 a 6 grabaciones en la no vista y de 1 a 9 en la completa. M3-Mundo+ es el que cubre más especies.
+
+**Decisión de modelo final (30 nov): M3-Mundo+ es el modelo de la app y M1-app es el modelo base del informe. No se itera más sobre los modelos.**
+
+- **En top-1 ninguno gana.** La comparación pareada, grabación por grabación con McNemar y bootstrap, no encuentra diferencias significativas entre M1-app, M2-Mundo, M3+ y M3-Mundo+. El p más bajo es 0,15: corresponde a M1-app sobre M3-Mundo+ en la no vista, con 9 contra 3 grabaciones discordantes y un IC95 de la diferencia entre 0 y +9 puntos. En la completa, todos los IC95 incluyen el cero.
+- **Por eso se decide por los criterios secundarios, y en ellos gana M3-Mundo+:**
+  - **Cobertura:** 297 especies. Incluye todas las de M1-app (las 8 que parecen faltar son la misma especie con otro nombre en 2.4, como *Accipiter chilensis* y *A. bicolor*) y suma unas 64 que M1-app nunca puede acertar, entre ellas el cóndor, el picaflor de Arica, el picaflor de Juan Fernández, el pingüino de Humboldt y el ñandú.
+  - **F1 macro:** el mejor de la prueba completa, 0,833.
+  - **Top-3:** el mejor de la no vista, 93,8 %, que es lo que muestra el panel de alternativas.
+  - **Trabajo del equipo:** es el único modelo que usa todo lo que hizo el equipo: la división por grabador, la cabeza propia sobre 2.4 y los sintéticos.
+- **Riesgos, que se informan:**
+  - 35 clases tienen solo 1 o 2 grabaciones reales y ninguna grabación de prueba.
+  - Esas clases atraen 7 de los 105 errores de la completa.
+  - En la no vista, la prueba más limpia, M3-Mundo+ queda último del grupo, aunque sin significancia.
+  - Se mitigan con el umbral de "no estoy seguro", que se elige en la validación chilena, y con las alternativas en pantalla.
+- **Alternativa conservadora:** si se prefiere no depender de los sintéticos, M2-Mundo, con el mejor F1 de la no vista, 0,868, y 261 clases.
+- **Lo que queda:**
+  - umbral de "no estoy seguro": **hecho** (ver el párrafo siguiente);
+  - F1 por especie y matriz de confusión para el informe: **hecho** (notebook `10_metricas_informe.ipynb`, salidas en `modelos/M3_mundo/informe/`);
+  - exportar la cabeza a la web.
+  
+  El experimento de fuga queda como limitación.
+
+**Umbral de "no estoy seguro" (30 nov, notebook `11_umbral_no_seguro.ipynb`).** La app da una respuesta "segura" (especie con foto) solo si la especie más probable supera a la segunda por un **margen de al menos 0,11** en probabilidad (promedio de las ventanas de 3 s). Si no, dice "no estoy seguro" y muestra las 3 más probables. Se eligió en la validación chilena con todas las especies (448 grabaciones, 112 especies) como el corte más bajo con el que al menos 9 de cada 10 respuestas seguras son correctas; desde ese corte la precisión no vuelve a bajar de 0,90. El margen separa aciertos de errores mejor que la probabilidad de la primera (AUC 0,829 contra 0,791). En la validación, 86 % de las grabaciones reciben respuesta segura, con 90,6 % de acierto; en las no seguras, la especie correcta está entre las 3 mostradas en el 71 % de los casos.
+
+En la prueba, sin usarla para decidir: no vista 80,7 % de respuestas seguras con 90,6 % de acierto (11 errores con foto de 145 grabaciones); completa 81,6 % con 90,3 % (44 de 555); con todas las especies, 80,0 % con 88,4 %. Comparado con responder siempre (79,3 % y 81,1 % de top-1), la respuesta con foto pasa a acertar 9 de cada 10 veces a cambio de que 1 de cada 5 grabaciones quede como "no estoy seguro". Para un equilibrio distinto: 85 % de precisión pide margen 0,02 (96 % de cobertura) y 95 % pide 0,37 (65 %). **Limitación:** las 4 grabaciones de prueba de especies sin clase (3 de *Tachyeres pteneres*, 1 de *Thalassarche chrysostoma*) se responden con su especie hermana (*T. patachonicus*, *T. melanophris*) y el umbral no las ataja; el umbral filtra dudas entre clases, no detecta especies que el modelo no conoce. Archivos: `modelos/M3_mundo/umbral.json` (lo lee la app) e `informe/umbral_no_seguro.png` y `umbral_curva.csv`.
+
+**Hallazgo de la escucha: XC783602** (*Theristicus melanopis*, entrenamiento chileno, calidad B). En XC está declarada como *begging call* de un juvenil, no como el graznido típico del adulto, y fue grabada junto a la Carretera Austral. BirdNET 2.4 no le da a la bandurria más de 0,004 en ninguna de sus 14 ventanas; en 6 de ellas la clase más alta es "Engine" (hasta 0,58) y los últimos 15 s están casi en silencio. La calidad A–E de XC la pone quien sube la grabación, así que una "B" no garantiza que el ave se oiga bien. Además de servir de canto para 5 sintéticos de bandurria (90232010, 90232011, 90232012, 90232041, 90232051), sus tramos sin ave sirven de fondo para otros 17 sintéticos, que es un uso correcto. **Decisión (29 nov): se excluye.** Queda anotada en `data/metadata/grabaciones_excluidas.csv`, que leen el arnés (sale del manifiesto al cargarlo), `cargar_conjunto` del notebook 03 y las fuentes del notebook 08; sus 5 sintéticos se descartaron y se volvieron a correr los notebooks 07 y 09. No se excluyen en bloque las grabaciones que BirdNET no reconoce: en el entrenamiento hay 481 de 7.853 (94 chilenas, muchas de calidad A) con puntaje máximo < 0,01 para su especie, y muchas deben ser llamados reales que BirdNET no conoce; sacarlas sesgaría nuestras cabezas hacia lo que BirdNET ya sabe.
+
+**Hallazgo de la escucha del 08b: XC881240** (*Systellura longirostris*, entrenamiento del resto del mundo, Colombia, calidad A). Al escucharla se oye casi silencio, y el archivo lo confirma: es un WAV de 24 bits de 207 s con pico de −118 dBFS, es decir, silencio digital. BirdNET 2.4 no le da más de 0,0002 a ninguna clase en sus 69 ventanas. El archivo pesa lo esperado, así que la descarga no se cortó.
+
+Se revisaron los embeddings de las 12.998 grabaciones y es la única con ventanas de silencio digital. Se excluyó el 30 nov en `grabaciones_excluidas.csv`. Los 102 sintéticos nuevos de ñañarca del 08b, 5 de los cuales usaban su audio, se regeneraron sin ella y se volvieron a correr el 07 y el 09b. No afecta a M0, M1, M2-Chile, M3 ni M3+, porque esos modelos no entrenan con grabaciones del resto del mundo.
 
 **Métricas.** Exactitud top-1 y top-3, F1 macro sobre las especies con ≥ 3 grabaciones de prueba (informada en la prueba no vista y en la completa), F1 por especie, matriz de confusión y porcentaje de "no estoy seguro". Una respuesta fuera de la Lista Chile cuenta como error. La meta original de F1 ≥ 0,80 era para 10–15 especies. Con alcance nacional, la meta realista es **superar claramente a M1 con las especies de la app (el modelo a batir, 28 nov) en top-1, la métrica principal, y ganarle a M0**. Todo se evalúa con el **arnés común** (`notebooks/04_arnes_evaluacion.ipynb`): la unidad es la grabación, y su puntaje por especie es el **promedio de la probabilidad entre sus ventanas** (elegido el 26 nov con la validación chilena de M1, donde le ganó al máximo: top-1 0,822 frente a 0,806). Un acierto exige que el top-1 sea la clase que el modelo usa para la especie (las clases compartidas y las "especies madre" de 2.4 cuentan como acierto; en nuestras cabezas rige la regla de pares del 28 nov, sección 3.4). Cada corrida se anota en `modelos/resultados.csv`.
 
@@ -311,7 +368,7 @@ Los sintéticos suman a lo más unas 2 grabaciones en el grupo B, lo que está d
 
 ## 4. Roles con 3 integrantes
 
-Laura Díaz dejó el curso, así que el equipo es de tres personas. No se siguió un reparto fijo: cada uno tomó tareas según avanzaba el trabajo.
+El equipo quedó en tres personas desde el 19 de noviembre. No se siguió un reparto fijo: cada uno tomó tareas según avanzaba el trabajo.
 
 | Integrante | Lo hecho y lo que le toca |
 |---|---|
@@ -356,9 +413,9 @@ gantt
 
 | Fecha | Objetivo del día | Nicolás | Pablo | Noemi | Resultado |
 |---|---|---|---|---|---|
-| **Mar 24 nov** | Arranque | ✔ Notebook 01: inventario de Chile y del mundo para las 308 especies, división 70/15/15 por grabador, criterios de viabilidad y `manifest_descarga.csv`. Carpetas en `D:\Proyectos\BirdSonar\` (`metadata/`, `audio/`, `embeddings/`, `splits/`); instalar BirdNET-Analyzer | Revisar `inventario_especies.csv` | Instalar Perch 2.0 (Kaggle u ONNX) y BirdNET+ V3.0 (`pip install birdnet`) | Inventario y entornos listos |
+| **Mar 24 nov** | Arranque | ✔ Notebook 01: inventario de Chile y del mundo para las 308 especies, división 70/15/15 por grabador, criterios de viabilidad y `manifest_descarga.csv`. Carpetas en `BIRDSONAR_DATA/` (`metadata/`, `audio/`, `embeddings/`, `splits/`); instalar BirdNET-Analyzer | Revisar `inventario_especies.csv` | Instalar Perch 2.0 (Kaggle u ONNX) y BirdNET+ V3.0 (`pip install birdnet`) | Inventario y entornos listos |
 | **Mié 25 nov** | Descarga, listas y prueba rápida | Notebook 02: tanda piloto de 20 audios para medir velocidad y después la descarga completa en la noche, a 1 solicitud por segundo como pide la API (originales sin convertir ni borrar; Chile primero). **Hecho (24–25 nov):** 12.999 de 13.002 audios, 31,2 GB, 14,7 h; fallaron 3 de entrenamiento mundo (2 *Falco peregrinus* con error 500 y 1 *Podilymbus podiceps* con 404) | Lista Chile con el filtro de 2.4; **tabla de equivalencias de nombres** XC ↔ BirdNET 2.4 ↔ Perch ↔ V3.0 (hay géneros renombrados, como *Idiopsar*, *Geospizopsis* o *Leucocarbo*); revisar la división 70/15/15 del notebook 01. **Hecho (25 nov, Pablo Rojas, notebook 01b):** lista Chile, equivalencias y revisión de la división, que encontró la fuga por nombres de grabador; ver [lista_chile_equivalencias.md](lista_chile_equivalencias.md) | Prueba rápida de BirdNET 2.4, Perch 2.0 y V3.0 con ~30 grabaciones de prueba: que corran, cuánto tardan, primeros aciertos | **Hito 1:** listas y splits congelados; descarga corriendo |
-| **Jue 26 nov** | Embeddings, M0 y M1 | Notebook 03: embeddings de BirdNET 2.4 sobre lo descargado (**listo el 26 nov**: paquete `birdnet` 1.6 con LiteRT en Python 3.14, 1024 dimensiones por ventana de 3 s, un `.npy` por grabación en `D:/Proyectos/BirdSonar/embeddings/birdnet24/` como caché, empaquetados en un `.npz` por especie en `data/embeddings/birdnet24/` (Drive) para compartir y entrenar M2/M3 en cualquier PC; ~115–150 veces el tiempo real, ~1–1,5 h para todo; validado contra `birdnet` con coseno 1,0); **M1:** 2.4 con filtro Chile y sin filtro (**hecho el 26 nov**, notebook 06: top-1 80,7 % en la prueba no vista) | ~~Clips de YouTube para prueba~~ (descartado el 28 nov) | Arnés de evaluación común (**hecho**, notebook 04); **M0:** Perch y V3.0 (**hecho el 27 nov**, notebook 05: M0 = V3.0 con su filtro de Chile, top-1 74,5 % en la prueba no vista frente a 80,7 % de M1; Perch verificado contra TensorFlow en el notebook 05b) | **Hito 2:** tabla M0 vs. M1 |
+| **Jue 26 nov** | Embeddings, M0 y M1 | Notebook 03: embeddings de BirdNET 2.4 sobre lo descargado (**listo el 26 nov**: paquete `birdnet` 1.6 con LiteRT en Python 3.14, 1024 dimensiones por ventana de 3 s, un `.npy` por grabación en `BIRDSONAR_DATA/embeddings/birdnet24/` como caché, empaquetados en un `.npz` por especie en `data/embeddings/birdnet24/` (Drive) para compartir y entrenar M2/M3 en cualquier PC; ~115–150 veces el tiempo real, ~1–1,5 h para todo; validado contra `birdnet` con coseno 1,0); **M1:** 2.4 con filtro Chile y sin filtro (**hecho el 26 nov**, notebook 06: top-1 80,7 % en la prueba no vista) | ~~Clips de YouTube para prueba~~ (descartado el 28 nov) | Arnés de evaluación común (**hecho**, notebook 04); **M0:** Perch y V3.0 (**hecho el 27 nov**, notebook 05: M0 = V3.0 con su filtro de Chile, top-1 74,5 % en la prueba no vista frente a 80,7 % de M1; Perch verificado contra TensorFlow en el notebook 05b) | **Hito 2:** tabla M0 vs. M1 |
 | **Vie 27 nov** | M2 | **M2-Mundo y M2-Chile** (cabeza propia sobre los embeddings del 03) y barrido corto de opciones | Datos sintéticos **v1** (ruido de fondo) sobre recortes chilenos de train | Prueba técnica web: BirdNET 2.4 en el navegador sacando embeddings, más la cabeza propia | M2 listo y riesgo web despejado |
 | **Sáb 28 nov** | M3 | **M3-Chile** con v1 y después v2; ablación 1:1 y 1:2 | Datos sintéticos **v2** (tono, velocidad, ecualización); escuchar y descartar los malos | Métricas por especie, matrices de confusión, umbral "no estoy seguro" | M3 listo |
 | **Dom 29 nov** | Holgura técnica | Repetir corridas fallidas; elegir el modelo final | Créditos (IDs de Xeno-canto, licencias, videos) y fotos de referencia con licencia | Tabla final M0–M3 y figuras | **Hito 3:** modelo final elegido |
@@ -399,5 +456,5 @@ Cualquiera se ejecuta con onnxruntime-web. Por eso la prueba técnica va el vier
 - Perch 2.0 en ONNX y TFLite (comunitario): https://huggingface.co/justinchuby/Perch-onnx
 - Perch 2.0 sin cabeza, solo embeddings (comunitario): https://huggingface.co/sammlapp/Perch_v2_headless
 - BirdNET-Analyzer, modelos (v2.4: backbone tipo EfficientNetB0, embedding de 1.024): https://birdnet-team.github.io/BirdNET-Analyzer/stable/models.html
-- Inventario propio de Xeno-canto, Chile y mundo (24 nov 2026): `notebooks/01_inventario_xc.ipynb` → `D:\Proyectos\BirdSonar\metadata\inventario_especies.csv` y `manifest_descarga.csv`
+- Inventario propio de Xeno-canto, Chile y mundo (24 nov 2026): `notebooks/01_inventario_xc.ipynb` → `BIRDSONAR_DATA/metadata\inventario_especies.csv` y `manifest_descarga.csv`
 - Criterio de 20 grabaciones y 50 minutos: notebook de la Clase 21 (`Clase 21 - Apoyo en clases/sic_2026_ia_Clase_21.ipynb`) y `metricas_xc_chile.csv`

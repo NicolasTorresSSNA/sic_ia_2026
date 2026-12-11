@@ -28,4 +28,5 @@ __pycache__/
 desktop.ini
 *.lnk
 *.gsheet
+*.gslides
 .vscode/

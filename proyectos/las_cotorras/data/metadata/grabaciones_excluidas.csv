@@ -1,2 +1,3 @@
 id,especie,split,origen,q,motivo,detectado_por,fecha
 783602,Theristicus melanopis,entrenamiento,chile,B,"No se oye la especie: begging call de juvenil junto a la Carretera Austral; BirdNET 2.4 <= 0,004 para la bandurria y 'Engine' en 6 de 14 ventanas",escucha de sintéticos (Nicolás),2026-11-29
+881240,Systellura longirostris,entrenamiento,mundo,A,"Silencio digital: WAV de 24 bits con pico de -118 dBFS en los 207 s; BirdNET 2.4 <= 0,0002 para cualquier clase en las 69 ventanas; única así entre las 12.998 grabaciones",escucha de sintéticos 08b (Nicolás),2026-11-30

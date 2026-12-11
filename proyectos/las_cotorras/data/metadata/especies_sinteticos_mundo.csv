@@ -1,0 +1,298 @@
+﻿indice,grupo,especie,nombre_es,reales,chile_ent,grabadores,minutos,evaluable,evaluable_no_vista,etiqueta_v24,en_cabeza_chile,proporcion,n_sinteticos,reutilizados,nuevos
+0,A,Accipiter chilensis,Gavilán Chileno,4,2,2,2.1,False,False,Accipiter bicolor_Bicolored Hawk,True,3,12,0,12
+1,A,Aeronautes andecolus,Vencejo Andino,8,3,4,7.8,False,False,Aeronautes andecolus_Andean Swift,True,3,24,9,15
+2,A,Agelasticus thilius,Varillero Aliamarillo,26,7,11,46.0,True,False,Agelasticus thilius_Yellow-winged Blackbird,True,3,78,21,57
+3,A,Agriornis albicauda,Gaucho Andino,8,1,3,3.7,False,False,,False,3,24,0,24
+4,B,Agriornis lividus,Gaucho Grande,2,2,2,0.7,False,False,,False,9,18,0,18
+5,A,Agriornis montanus,Gaucho Serrano,9,2,5,10.8,False,False,Agriornis montanus_Black-billed Shrike-Tyrant,True,3,27,0,27
+6,A,Anairetes fernandezianus,Cachudito de las Juan Fernández,4,4,1,0.3,False,False,,False,3,12,12,0
+7,A,Anairetes flavirostris,Cachudito Piquiamarillo,4,0,4,3.9,False,False,Anairetes flavirostris_Yellow-billed Tit-Tyrant,True,3,12,0,12
+8,A,Anairetes parulus,Cachudito Piquinegro,37,14,8,19.8,True,False,Anairetes parulus_Tufted Tit-Tyrant,True,3,111,42,69
+9,A,Anairetes reguloides,Cachudito Crestiblanco,5,3,4,2.1,False,False,Anairetes reguloides_Pied-crested Tit-Tyrant,True,3,15,8,7
+10,A,Anas bahamensis,Ánade Gargantillo,7,2,3,2.0,False,False,,False,3,21,0,21
+11,A,Anas flavirostris,Cerceta Barcina,15,5,6,7.8,False,False,Anas flavirostris_Yellow-billed Teal,True,3,45,15,30
+12,A,Anas georgica,Ánade Maicero,6,2,3,4.5,False,False,Anas georgica_Yellow-billed Pintail,True,3,18,0,18
+13,A,Anthus correndera,Bisbita Correndera,26,6,16,18.6,True,True,Anthus correndera_Correndera Pipit,True,3,78,18,60
+14,A,Anthus hellmayri,Bisbita Pálido,26,5,10,18.9,False,False,Anthus hellmayri_Hellmayr's Pipit,True,3,78,15,63
+15,A,Aphrastura spinicauda,Rayadito Común,52,34,11,32.9,True,True,Aphrastura spinicauda_Thorn-tailed Rayadito,True,3,148,102,46
+16,A,Aptenodytes patagonicus,Pingüino Rey,21,6,6,19.0,False,False,Aptenodytes patagonicus_King Penguin,True,3,63,18,45
+17,A,Ardea alba,Garceta Grande,86,0,43,58.1,False,False,Ardea alba_Great Egret,True,3,114,0,114
+18,A,Ardea cocoi,Garza Cuca,29,2,16,9.0,False,False,Ardea cocoi_Cocoi Heron,True,3,87,0,87
+19,A,Ardenna creatopus,Pardela Patirrosa,9,7,2,11.0,True,False,Ardenna creatopus_Pink-footed Shearwater,True,3,27,21,6
+20,A,Ardenna grisea,Pardela Sombría,9,1,3,19.2,False,False,Ardenna grisea_Sooty Shearwater,True,3,27,0,27
+21,A,Asio flammeus,Búho Campestre,105,0,33,87.9,False,False,Asio flammeus_Short-eared Owl,True,3,95,0,95
+22,A,Asthenes anthoides,Canastero Austral,7,2,3,5.2,False,False,Asthenes anthoides_Austral Canastero,True,3,21,0,21
+23,B,Asthenes arequipae,Canastero de Arequipa,2,1,2,0.5,False,False,Asthenes dorbignyi_Creamy-breasted Canastero,True,9,18,0,18
+24,A,Asthenes modesta,Canastero Pálido,19,3,6,10.9,True,False,Asthenes modesta_Cordilleran Canastero,True,3,57,9,48
+25,B,Asthenes pudibunda,Piscuiz Peruano,1,1,1,0.1,False,False,Asthenes pudibunda_Canyon Canastero,True,9,9,0,9
+26,A,Asthenes pyrrholeuca,Canastero Coludo,23,6,11,9.6,False,False,Asthenes pyrrholeuca_Sharp-billed Canastero,True,3,69,18,51
+27,A,Athene cunicularia,Mochuelo de Madriguera,71,4,37,45.2,False,False,Athene cunicularia_Burrowing Owl,True,3,129,12,117
+28,A,Attagis gayi,Agachona Grande,24,6,8,17.8,False,False,Attagis gayi_Rufous-bellied Seedsnipe,True,3,72,18,54
+29,A,Attagis malouinus,Agachona Patagona,5,4,3,1.0,False,False,,False,3,15,12,3
+30,A,Bubo magellanicus,Búho Magallánico,17,5,3,41.9,True,False,Bubo virginianus_Great Horned Owl,True,3,51,15,36
+31,A,Bubulcus ibis,Garcilla Bueyera Occidental,131,4,54,117.9,False,False,Bubulcus ibis_Cattle Egret,True,3,69,12,57
+32,A,Buteo albigula,Busardo Gorjiblanco,4,1,2,0.9,False,False,Buteo albigula_White-throated Hawk,True,3,12,0,12
+33,B,Buteo ventralis,Busardo Patagón,1,1,1,1.4,False,False,,False,9,9,0,9
+34,A,Calidris alba,Correlimos Tridáctilo,124,0,37,36.0,False,False,Calidris alba_Sanderling,True,3,76,0,76
+35,A,Calidris bairdii,Correlimos de Baird,41,2,5,17.2,False,False,Calidris bairdii_Baird's Sandpiper,True,3,123,0,123
+36,A,Calidris fuscicollis,Correlimos Culiblanco,23,1,9,10.3,False,False,Calidris fuscicollis_White-rumped Sandpiper,True,3,69,0,69
+37,A,Calidris pusilla,Correlimos Semipalmeado,57,0,7,31.4,False,False,Calidris pusilla_Semipalmated Sandpiper,True,3,143,0,143
+38,A,Callipepla californica,Colín de California,99,6,27,120.0,True,False,Callipepla californica_California Quail,True,3,101,18,83
+39,A,Campephilus magellanicus,Picamaderos de Magallanes,10,5,6,13.8,True,False,Campephilus magellanicus_Magellanic Woodpecker,True,3,30,15,15
+40,A,Caracara plancus,Caracara Carancho,80,1,36,35.0,False,False,Caracara plancus_Crested Caracara,True,3,120,0,120
+41,A,Catamenia analis,Semillero Colifajado,11,0,9,6.7,False,False,Catamenia analis_Band-tailed Seedeater,True,3,33,0,33
+42,A,Cathartes aura,Aura Gallipavo,4,2,3,6.2,False,False,Cathartes aura_Turkey Vulture,True,3,12,0,12
+43,B,Charadrius alticola,Chorlitejo Andino,2,1,2,0.5,False,False,,False,9,18,0,18
+44,A,Charadrius collaris,Chorlitejo de Azara,20,0,7,7.0,False,False,Charadrius collaris_Collared Plover,True,3,60,0,60
+45,A,Charadrius falklandicus,Chorlitejo Malvinero,3,1,3,2.0,False,False,Charadrius falklandicus_Two-banded Plover,True,3,9,0,9
+46,A,Charadrius modestus,Chorlito Chileno,7,4,6,1.5,False,False,Charadrius modestus_Rufous-chested Dotterel,True,3,21,12,9
+47,A,Charadrius vociferus,Chorlitejo Culirrojo,134,1,67,84.6,False,False,Charadrius vociferus_Killdeer,True,3,66,0,66
+48,A,Chloephaga hybrida,Cauquén Caranca,4,1,3,3.0,False,False,,False,3,12,0,12
+49,A,Chloephaga melanoptera,Cauquén Guayata,12,5,5,8.6,False,False,Oressochen melanopterus_Andean Goose,True,3,36,15,21
+50,A,Chloephaga picta,Cauquén Común,7,1,2,1.8,False,False,Chloephaga picta_Upland Goose,True,3,21,0,21
+51,A,Chloephaga poliocephala,Cauquén Cabecigrís,5,1,3,1.0,False,False,,False,3,15,0,15
+52,A,Chloephaga rubidiceps,Cauquén Colorado,4,0,1,0.5,False,False,,False,3,12,0,12
+53,A,Chroicocephalus maculipennis,Gaviota Cahuil,8,2,4,5.8,False,False,Chroicocephalus maculipennis_Brown-hooded Gull,True,3,24,0,24
+54,A,Chroicocephalus serranus,Gaviota Andina,23,5,10,9.1,False,False,Chroicocephalus serranus_Andean Gull,True,3,69,15,54
+55,A,Cinclodes albiventris,Remolinera Común Meridional,13,6,4,10.7,False,False,Cinclodes albiventris_Cream-winged Cinclodes,True,3,39,18,21
+56,A,Cinclodes atacamensis,Remolinera Castaña,3,1,3,1.2,False,False,,False,3,9,0,9
+57,A,Cinclodes fuscus,Remolinera Fusca,53,19,2,29.0,False,False,Cinclodes fuscus_Buff-winged Cinclodes,True,3,147,57,90
+58,A,Cinclodes nigrofumosus,Remolinera Costera Chilena,3,3,1,8.3,False,False,Cinclodes nigrofumosus_Seaside Cinclodes,True,3,9,9,0
+59,A,Cinclodes oustaleti,Remolinera Chica,4,3,2,1.3,False,False,Cinclodes oustaleti_Gray-flanked Cinclodes,True,3,12,9,3
+60,A,Cinclodes patagonicus,Remolinera Araucana,15,7,5,8.6,True,False,Cinclodes patagonicus_Dark-bellied Cinclodes,True,3,45,21,24
+61,B,Circus cinereus,Aguilucho Vari,1,0,1,0.8,False,False,,False,9,9,0,9
+62,A,Cistothorus platensis,Cucarachero Sabanero,129,2,49,101.5,True,True,Cistothorus platensis_Grass Wren,True,3,71,6,65
+63,A,Colaptes pitius,Carpintero Pitío,14,10,6,6.2,False,False,Colaptes pitius_Chilean Flicker,True,3,42,30,12
+64,A,Colaptes rupicola,Carpintero Andino,22,10,5,19.1,False,False,Colaptes rupicola_Andean Flicker,True,3,66,30,36
+65,A,Colibri coruscans,Colibrí Rutilante,83,3,50,75.5,False,False,Colibri coruscans_Sparkling Violetear,True,3,117,9,108
+66,A,Colorhamphus parvirostris,Peutrén,11,8,4,7.6,True,False,Colorhamphus parvirostris_Patagonian Tyrant,True,3,33,24,9
+67,A,Columba livia,Paloma Bravía,64,1,29,153.8,False,False,Columba livia_Rock Pigeon,True,3,136,0,136
+68,A,Columbina cruziana,Columbina Quiquagua,18,2,8,13.2,False,False,Columbina cruziana_Croaking Ground Dove,True,3,54,0,54
+69,A,Columbina picui,Columbina Picuí,20,1,11,19.7,False,False,Columbina picui_Picui Ground Dove,True,3,60,0,60
+70,A,Conirostrum binghami,Conirrostro Gigante,12,1,7,10.1,False,False,Conirostrum binghami_Giant Conebill,True,3,36,0,36
+71,A,Conirostrum cinereum,Conirrostro Cinéreo,15,3,7,11.2,False,False,Conirostrum cinereum_Cinereous Conebill,True,3,45,9,36
+72,A,Conirostrum tamarugense,Conirrostro de Tamarugal,8,8,3,5.0,False,False,Conirostrum tamarugense_Tamarugo Conebill,True,3,24,24,0
+73,A,Coragyps atratus,Zopilote Negro,25,1,13,14.8,False,False,Coragyps atratus_Black Vulture,True,3,75,0,75
+74,A,Coscoroba coscoroba,Cisne Coscoroba,12,2,10,6.7,False,False,Coscoroba coscoroba_Coscoroba Swan,True,3,36,0,36
+75,A,Curaeus curaeus,Tordo Patagón,39,32,3,68.1,True,True,Curaeus curaeus_Austral Blackbird,True,3,117,96,21
+76,A,Cyanoliseus patagonus,Loro Barranquero,19,2,4,14.8,True,False,Cyanoliseus patagonus_Burrowing Parakeet,True,3,57,5,52
+77,A,Cygnus melancoryphus,Cisne Cuellinegro,3,2,2,1.7,False,False,Cygnus melancoryphus_Black-necked Swan,True,3,9,0,9
+78,A,Diglossa brunneiventris,Pinchaflor Gorjinegro,4,1,4,4.3,False,False,Diglossa brunneiventris_Black-throated Flowerpiercer,True,3,12,0,12
+79,A,Diuca diuca,Diuca Común,24,17,5,21.0,True,True,Diuca diuca_Diuca Finch,True,3,72,51,21
+80,A,Elaenia albiceps,Fiofío Crestiblanco,41,7,19,33.8,False,False,Elaenia albiceps_White-crested Elaenia,True,3,123,21,102
+81,A,Elaenia chilensis,Fiofío Crestiblanco,57,16,16,50.9,True,False,Elaenia albiceps_White-crested Elaenia,True,3,143,47,96
+82,A,Elanus leucurus,Elanio Maromero,15,1,3,25.3,False,False,Elanus leucurus_White-tailed Kite,True,3,45,0,45
+83,A,Enicognathus ferrugineus,Cotorra Cachaña,16,6,8,12.2,True,False,Enicognathus ferrugineus_Austral Parakeet,True,3,48,18,30
+84,A,Enicognathus leptorhynchus,Cotorra Choroy,9,9,2,18.4,True,False,Enicognathus leptorhynchus_Slender-billed Parakeet,True,3,27,27,0
+85,A,Eugralla paradoxa,Churrín Grande,35,25,14,18.9,True,False,Eugralla paradoxa_Ochre-flanked Tapaculo,True,3,105,75,30
+86,A,Eulidia yarrellii,Colibrí de Arica,3,3,1,0.8,False,False,,False,3,9,9,0
+87,A,Falco femoralis,Halcón Aleto,16,1,10,8.9,False,False,Falco femoralis_Aplomado Falcon,True,3,48,0,48
+88,A,Falco peregrinus,Halcón Peregrino,136,0,109,96.2,False,False,Falco peregrinus_Peregrine Falcon,True,3,64,0,64
+89,A,Falco sparverius,Cernícalo Americano,85,1,43,59.7,False,False,Falco sparverius_American Kestrel,True,3,115,0,115
+90,A,Fulica ardesiaca,Focha Andina,8,0,1,5.2,False,False,Fulica ardesiaca_Slate-colored Coot,True,3,24,0,24
+91,A,Fulica armillata,Focha de Ligas,10,4,5,2.3,False,False,Fulica armillata_Red-gartered Coot,True,3,30,12,18
+92,A,Fulica gigantea,Focha Gigante,12,10,3,10.1,False,False,Fulica gigantea_Giant Coot,True,3,36,30,6
+93,A,Fulica leucoptera,Focha Aliblanca,8,1,6,1.6,False,False,,False,3,24,0,24
+94,A,Fulica rufifrons,Focha Frentirroja,17,4,4,4.5,False,False,Fulica rufifrons_Red-fronted Coot,True,3,51,11,40
+95,A,Gallinago magellanica,Agachadiza Magallánica,6,1,3,19.7,True,False,Gallinago magellanica_Magellanic Snipe,True,3,18,2,16
+96,A,Gallinago paraguaiae,Agachadiza Paraguaya,22,1,12,8.1,False,False,Gallinago paraguaiae_Paraguayan Snipe,True,3,66,0,66
+97,A,Gallinago stricklandii,Agachadiza Fueguina,4,4,1,4.9,False,False,,False,3,12,12,0
+98,A,Geositta antarctica,Minero Austral,3,1,3,1.7,False,False,Geositta antarctica_Short-billed Miner,True,3,9,0,9
+99,A,Geositta cunicularia,Minero Común,10,2,5,2.6,False,False,Geositta cunicularia_Common Miner,True,3,30,0,30
+100,B,Geositta isabellina,Minero Grande,1,1,1,0.2,False,False,,False,9,9,0,9
+101,B,Geositta maritima,Minero Gris,2,0,1,1.4,False,False,,False,9,18,0,18
+102,A,Geositta punensis,Minero Puneño,11,2,2,6.8,False,False,Geositta punensis_Puna Miner,True,3,33,0,33
+103,A,Geositta rufipennis,Minero Rojizo,15,8,5,11.7,True,False,Geositta rufipennis_Rufous-banded Miner,True,3,45,24,21
+104,A,Geospizopsis plebejus,Yal Plebeyo,22,0,8,11.5,False,False,Geospizopsis plebejus_Ash-breasted Sierra Finch,True,3,66,0,66
+105,A,Geospizopsis unicolor,Yal Plomizo,17,6,6,8.8,False,False,Geospizopsis unicolor_Plumbeous Sierra Finch,True,3,51,18,33
+106,A,Geranoaetus melanoleucus,Águila Mora,16,2,10,8.6,True,False,Geranoaetus melanoleucus_Black-chested Buzzard-Eagle,True,3,48,6,42
+107,A,Geranoaetus polyosoma,Busardo Dorsirrojo,7,1,4,2.1,True,True,Geranoaetus polyosoma_Variable Hawk,True,3,21,3,18
+108,A,Glaucidium nana,Mochuelo Patagón,31,17,15,15.9,True,True,Glaucidium nana_Austral Pygmy-Owl,True,3,93,51,42
+109,A,Glaucidium peruanum,Mochuelo Peruano,36,2,13,28.3,False,False,Glaucidium peruanum_Peruvian Pygmy-Owl,True,3,108,0,108
+110,A,Haematopus ater,Ostrero Negro Americano,10,4,5,3.7,False,False,Haematopus ater_Blackish Oystercatcher,True,3,30,12,18
+111,A,Haematopus leucopodus,Ostrero Magallánico,11,2,4,7.4,False,False,Haematopus leucopodus_Magellanic Oystercatcher,True,3,33,0,33
+112,A,Haematopus palliatus,Ostrero Pío Americano,58,7,13,27.4,False,False,Haematopus palliatus_American Oystercatcher,True,3,142,21,121
+113,A,Halobaena caerulea,Petrel Azulado,3,1,3,1.2,False,False,,False,3,9,0,9
+114,A,Heteronetta atricapilla,Pato Rinconero,5,2,2,1.3,False,False,,False,3,15,0,15
+115,A,Himantopus melanurus,Cigüeñuela Cuellinegra,27,5,13,17.0,False,False,Himantopus mexicanus_Black-necked Stilt,True,3,81,15,66
+116,A,Himantopus mexicanus,Cigüeñuela Cuellinegra,124,4,56,72.8,False,False,Himantopus mexicanus_Black-necked Stilt,True,3,76,12,64
+117,A,Hirundo rustica,Golondrina Común,148,0,148,113.1,False,False,Hirundo rustica_Barn Swallow,True,3,52,0,52
+118,A,Hydrobates hornbyi,Paíño Acollarado,3,3,2,4.1,False,False,,False,3,9,9,0
+119,B,Hydrobates markhami,Paíño Ahumado,1,1,1,6.4,False,False,,False,9,9,0,9
+120,A,Hydrobates tethys,Paíño de Galápagos,18,18,2,23.1,False,False,,False,3,54,54,0
+121,A,Hymenops perspicillatus,Viudita Picoplata,10,3,4,4.2,False,False,Hymenops perspicillatus_Spectacled Tyrant,True,3,30,9,21
+122,A,Idiopsar dorsalis,Yal Dorsirrojo,3,2,2,2.2,False,False,,False,3,9,0,9
+123,A,Idiopsar speculifer,Diuca Aliblanca,7,3,4,5.4,False,False,,False,3,21,9,12
+124,A,Ixobrychus involucris,Avetorillo Listado,10,0,5,5.6,True,True,Ixobrychus involucris_Stripe-backed Bittern,True,3,30,0,30
+125,A,Larosterna inca,Charrán Inca,4,1,3,3.0,True,True,Larosterna inca_Inca Tern,True,3,12,3,9
+126,B,Larus belcheri,Gaviota Simeón,2,0,2,0.8,False,False,Larus belcheri_Belcher's Gull,True,9,18,0,18
+127,A,Larus dominicanus,Gaviota Cocinera,36,6,15,22.5,True,False,Larus dominicanus_Kelp Gull,True,3,108,18,90
+128,A,Laterallus jamaicensis,Polluela Negruzca,90,18,24,58.0,True,True,Laterallus jamaicensis_Black Rail,True,3,110,54,56
+129,A,Leistes bellicosus,Loica Peruana,34,1,8,28.7,False,False,Leistes bellicosus_Peruvian Meadowlark,True,3,102,0,102
+130,A,Leistes loyca,Loica Común,27,9,4,38.1,True,True,Leistes loyca_Long-tailed Meadowlark,True,3,81,27,54
+131,A,Leptasthenura aegithaloides,Tijeral Colinegro,25,16,7,13.4,True,False,Leptasthenura aegithaloides_Plain-mantled Tit-Spinetail,True,3,75,48,27
+132,B,Leptasthenura striata,Tijeral Listado,1,1,1,0.9,False,False,Leptasthenura striata_Streaked Tit-Spinetail,True,9,9,0,9
+133,B,Lessonia rufa,Negrito Austral,1,0,1,0.8,False,False,,False,9,9,0,9
+134,B,Leucocarbo atriceps,,1,0,1,0.7,False,False,,False,9,9,0,9
+135,A,Leucocarbo magellanicus,Cormorán Magallánico,3,0,2,1.3,False,False,,False,3,9,0,9
+136,B,Leucophaeus modestus,Gaviota Garuma,2,2,1,2.9,False,False,Leucophaeus modestus_Gray Gull,True,9,18,0,18
+137,A,Leucophaeus pipixcan,Gaviota Pipizcan,21,4,11,11.6,False,False,Leucophaeus pipixcan_Franklin's Gull,True,3,63,12,51
+138,B,Leucophaeus scoresbii,Gaviota Patagona,2,1,2,1.8,False,False,Leucophaeus scoresbii_Dolphin Gull,True,9,18,0,18
+139,A,Limosa haemastica,Aguja Café,21,2,7,5.9,False,False,Limosa haemastica_Hudsonian Godwit,True,3,63,0,63
+140,A,Lophonetta specularioides,Ánade Juarjal,7,4,3,4.6,False,False,Lophonetta specularioides_Crested Duck,True,3,21,12,9
+141,A,Mareca sibilatrix,Silbón Overo,6,2,4,4.3,True,False,Mareca sibilatrix_Chiloe Wigeon,True,3,18,6,12
+142,A,Megaceryle torquata,Martín Gigante Neotropical,102,2,44,46.6,False,False,Megaceryle torquata_Ringed Kingfisher,True,3,98,0,98
+143,A,Melanodera melanodera,Yal Cejiblanco,5,2,2,3.0,False,False,Melanodera melanodera_White-bridled Finch,True,3,15,0,15
+144,A,Melanodera xanthogramma,Yal Cejiamarillo,15,8,4,9.6,False,False,Melanodera xanthogramma_Yellow-bridled Finch,True,3,45,24,21
+145,B,Merganetta armata,Pato Torrentero,2,1,2,1.0,False,False,,False,9,18,0,18
+146,B,Metriopelia aymara,Palomita Aimará,2,1,2,0.6,False,False,,False,9,18,0,18
+147,A,Metriopelia melanoptera,Palomita Alinegra,5,2,4,3.6,False,False,Metriopelia melanoptera_Black-winged Ground Dove,True,3,15,0,15
+148,A,Milvago chimango,Caracara Chimango,38,10,13,12.4,True,False,Milvago chimango_Chimango Caracara,True,3,114,30,84
+149,A,Mimus patagonicus,Sinsonte Patagón,18,4,8,25.7,False,False,Mimus patagonicus_Patagonian Mockingbird,True,3,54,12,42
+150,A,Mimus thenca,Sinsonte Tenca,16,16,5,20.4,True,False,Mimus thenca_Chilean Mockingbird,True,3,48,48,0
+151,A,Mimus triurus,Sinsonte Trescolas,18,1,7,21.3,False,False,Mimus triurus_White-banded Mockingbird,True,3,54,0,54
+152,A,Molothrus bonariensis,Tordo Renegrido,94,3,38,38.7,True,True,Molothrus bonariensis_Shiny Cowbird,True,3,106,8,98
+153,A,Molothrus rufoaxillaris,Tordo Chillón,46,5,16,17.2,False,False,Molothrus rufoaxillaris_Screaming Cowbird,True,3,138,15,123
+154,B,Muscisaxicola albifrons,Dormilona Gigante,2,0,2,1.0,False,False,,False,9,18,0,18
+155,B,Muscisaxicola albilora,Dormilona Cejiblanca,2,1,2,0.6,False,False,Muscisaxicola albilora_White-browed Ground-Tyrant,True,9,18,0,18
+156,B,Muscisaxicola flavinucha,Dormilona Fraile,2,1,2,1.9,False,False,,False,9,18,0,18
+157,A,Muscisaxicola maculirostris,Dormilona Chica,7,2,4,2.3,False,False,Muscisaxicola maculirostris_Spot-billed Ground-Tyrant,True,3,21,0,21
+158,A,Myiophobus fasciatus,Mosquero Estriado,95,0,17,59.8,False,False,Myiophobus fasciatus_Bran-colored Flycatcher,True,3,105,0,105
+159,A,Myiopsitta monachus,Perico Monje Argentino,118,1,47,85.8,True,True,Myiopsitta monachus_Monk Parakeet,True,3,82,3,79
+160,A,Nannopterum brasilianum,Cormorán Biguá,36,0,22,20.0,False,False,Nannopterum brasilianum_Neotropic Cormorant,True,3,108,0,108
+161,B,Neoxolmis rufiventris,Monjita Chocolate,2,1,2,3.2,False,False,,False,9,18,0,18
+162,B,Nothoprocta perdicaria,Tinamú Chileno,1,1,1,1.2,True,False,Nothoprocta perdicaria_Chilean Tinamou,True,9,9,9,0
+163,A,Numenius hudsonicus,Zarapito Trinador Americano,44,5,21,12.7,False,False,Numenius phaeopus_Whimbrel,True,3,132,15,117
+164,A,Numenius phaeopus,Zarapito Trinador Euroasiático,147,2,147,75.7,False,False,Numenius phaeopus_Whimbrel,True,3,53,0,53
+165,A,Nycticorax nycticorax,Martinete Común,140,9,133,81.7,False,False,Nycticorax nycticorax_Black-crowned Night-Heron,True,3,60,27,33
+166,A,Oceanites gracilis,Paíño de Elliot,15,15,2,18.9,False,False,,False,3,45,45,0
+167,A,Oceanites oceanicus,Paíño de Wilson,17,1,2,17.0,False,False,,False,3,51,0,51
+168,A,Ochetorhynchus melanurus,Chiricoca,8,8,2,3.8,True,False,Ochetorhynchus melanurus_Crag Chilia,True,3,24,24,0
+169,A,Ochetorhynchus phoenicurus,Bandurrita Patagona,6,1,3,1.4,False,False,Ochetorhynchus phoenicurus_Band-tailed Earthcreeper,True,3,18,0,18
+170,A,Ochetorhynchus ruficaudus,Bandurrita Piquirrecta,8,1,3,4.1,False,False,Ochetorhynchus ruficaudus_Straight-billed Earthcreeper,True,3,24,0,24
+171,A,Ochthoeca leucophrys,Pitajo Gris,7,0,3,2.8,False,False,Ochthoeca leucophrys_White-browed Chat-Tyrant,True,3,21,0,21
+172,A,Ochthoeca oenanthoides,Pitajo Canela,4,0,2,0.9,False,False,Ochthoeca oenanthoides_d'Orbigny's Chat-Tyrant,True,3,12,0,12
+173,A,Oreopholus ruficollis,Chorlito Cabezón,9,2,4,4.0,False,False,Oreopholus ruficollis_Tawny-throated Dotterel,True,3,27,0,27
+174,A,Oreotrochilus estella,Colibrí Puneño,5,4,2,2.0,False,False,Oreotrochilus estella_Andean Hillstar,True,3,15,12,3
+175,A,Oreotrochilus leucopleurus,Colibrí Cordillerano,4,3,3,1.4,False,False,,False,3,12,9,3
+176,A,Orochelidon andecola,Golondrina Andina,3,1,3,1.6,False,False,,False,3,9,0,9
+177,A,Oxyura ferruginea,Malvasía Andina,8,3,3,6.2,False,False,Oxyura ferruginea_Andean Duck,True,3,24,9,15
+178,A,Oxyura vittata,Malvasía Argentina,3,2,2,0.8,False,False,,False,3,9,0,9
+179,A,Parabuteo unicinctus,Busardo Mixto,23,7,11,72.1,True,False,Parabuteo unicinctus_Harris's Hawk,True,3,69,21,48
+180,A,Pardirallus sanguinolentus,Rascón Gallineta,54,17,19,37.8,True,False,Pardirallus sanguinolentus_Plumbeous Rail,True,3,146,51,95
+181,A,Passer domesticus,Gorrión Común,145,2,144,109.9,False,False,Passer domesticus_House Sparrow,True,3,55,0,55
+182,B,Patagioenas araucana,Paloma Araucana,1,1,1,0.1,False,False,Patagioenas araucana_Chilean Pigeon,True,9,9,0,9
+183,A,Patagioenas maculosa,Paloma Moteada Común,15,1,8,8.4,False,False,Patagioenas maculosa_Spot-winged Pigeon,True,3,45,0,45
+184,A,Patagona gigas,Colibrí Gigante,15,6,8,5.6,True,False,Patagona gigas_Giant Hummingbird,True,3,45,18,27
+185,B,Pelecanoides garnotii,Potoyunco Peruano,2,2,1,5.5,False,False,,False,9,18,0,18
+186,B,Pelecanoides magellani,Potoyunco Magallánico,2,2,1,1.0,False,False,,False,9,18,0,18
+187,A,Petrochelidon pyrrhonota,Golondrina Risquera,68,4,12,132.6,False,False,Petrochelidon pyrrhonota_Cliff Swallow,True,3,132,11,121
+188,A,Phalcoboenus megalopterus,Caracara Andino,3,2,2,2.6,False,False,,False,3,9,0,9
+189,A,Phegornis mitchellii,Chorlitejo Cordillerano,3,2,2,4.3,True,False,Phegornis mitchellii_Diademed Sandpiper-Plover,True,3,9,6,3
+190,A,Phleocryptes melanops,Junquero,40,9,21,27.6,True,False,Phleocryptes melanops_Wren-like Rushbird,True,3,120,27,93
+191,B,Phoenicoparrus andinus,Parina Grande,1,0,1,0.3,False,False,Phoenicoparrus andinus_Andean Flamingo,True,9,9,0,9
+192,A,Phoenicopterus chilensis,Flamenco Chileno,6,1,3,1.8,False,False,Phoenicopterus chilensis_Chilean Flamingo,True,3,18,0,18
+193,A,Phrygilus atriceps,Yal Cabecinegro,3,2,2,2.7,False,False,Phrygilus atriceps_Black-hooded Sierra Finch,True,3,9,0,9
+194,A,Phrygilus gayi,Yal Cabecigrís,19,12,3,16.4,True,True,Phrygilus gayi_Gray-hooded Sierra Finch,True,3,57,35,22
+195,A,Phrygilus patagonicus,Yal Patagón,17,12,9,13.0,True,False,Phrygilus patagonicus_Patagonian Sierra Finch,True,3,51,36,15
+196,A,Phytotoma rara,Cortarramas Chileno,7,4,3,4.4,False,False,Phytotoma rara_Rufous-tailed Plantcutter,True,3,21,12,9
+197,A,Plegadis chihi,Morito Cariblanco,35,0,13,13.0,False,False,Plegadis chihi_White-faced Ibis,True,3,105,0,105
+198,B,Plegadis ridgwayi,Morito de la Puna,2,0,2,0.7,False,False,Plegadis ridgwayi_Puna Ibis,True,9,18,0,18
+199,A,Pluvialis dominica,Chorlito Dorado Americano,29,0,10,19.8,False,False,Pluvialis dominica_American Golden-Plover,True,3,87,0,87
+200,A,Pluvialis squatarola,Chorlito Gris,101,0,53,46.1,False,False,Pluvialis squatarola_Black-bellied Plover,True,3,99,0,99
+201,B,Pluvianellus socialis,Chorlito de Magallanes,2,0,2,0.5,False,False,,False,9,18,0,18
+202,A,Podiceps major,Somormujo Macachón,22,15,7,9.1,True,False,Podiceps major_Great Grebe,True,3,66,45,21
+203,A,Podiceps occipitalis,Zampullín Plateado,5,3,3,1.6,False,False,Podiceps occipitalis_Silvery Grebe,True,3,15,7,8
+204,A,Podilymbus podiceps,Zampullín Picogrueso,58,1,2,159.8,True,False,Podilymbus podiceps_Pied-billed Grebe,True,3,142,3,139
+205,A,Poikilocarbo gaimardi,Cormorán Chuita,3,3,2,3.9,False,False,,False,3,9,9,0
+206,A,Porphyriops melanops,Gallineta Pintada,16,3,5,8.1,False,False,Porphyriops melanops_Spot-flanked Gallinule,True,3,48,9,39
+207,A,Porphyrospiza alaudina,Yal Platero,17,2,6,9.3,False,False,Rhopospina alaudina_Band-tailed Sierra Finch,True,3,51,0,51
+208,A,Procellaria aequinoctialis,Pardela Gorjiblanca,12,4,3,11.5,False,False,,False,3,36,12,24
+209,A,Pseudasthenes humicola,Canastero Colinegro,13,13,4,8.0,True,False,Pseudasthenes humicola_Dusky-tailed Canastero,True,3,39,39,0
+210,A,Pseudocolopteryx citreola,Doradito Limón,15,4,4,4.4,False,False,Pseudocolopteryx citreola_Ticking Doradito,True,3,45,12,33
+211,A,Psilopsiagon aurifrons,Catita Frentidorada,8,6,2,5.0,False,False,Psilopsiagon aurifrons_Mountain Parakeet,True,3,24,18,6
+212,B,Pterodroma heraldica,Petrel del Herald,2,0,1,0.4,False,False,,False,9,18,0,18
+213,B,Pterodroma neglecta,Petrel de las Kermadec,1,0,1,0.2,False,False,Pterodroma neglecta_Kermadec Petrel,True,9,9,0,9
+214,A,Pteroptochos castaneus,Huet-Huet Gorjicastaño,7,7,3,9.0,False,False,Pteroptochos castaneus_Chestnut-throated Huet-huet,True,3,21,21,0
+215,A,Pteroptochos megapodius,Huet-Huet Turca,40,40,2,22.4,True,False,Pteroptochos megapodius_Moustached Turca,True,3,120,120,0
+216,A,Pteroptochos tarnii,Huet-Huet Gorjinegro,19,11,8,10.4,True,True,Pteroptochos tarnii_Black-throated Huet-huet,True,3,57,33,24
+217,B,Puffinus nativitatis,Pardela de Kiritimati,2,0,2,0.9,False,False,Puffinus nativitatis_Christmas Shearwater,True,9,18,0,18
+218,A,Pygarrhichas albogularis,Picolezna Comesebo,21,14,10,10.6,True,False,Pygarrhichas albogularis_White-throated Treerunner,True,3,63,41,22
+219,A,Pygochelidon cyanoleuca,Golondrina Barranquera,76,2,41,46.6,False,False,Pygochelidon cyanoleuca_Blue-and-white Swallow,True,3,124,0,124
+220,A,Pyrocephalus obscurus,Mosquero Cardenal,53,0,1,134.4,False,False,Pyrocephalus rubinus_Vermilion Flycatcher,True,3,147,0,147
+221,A,Pyrocephalus rubinus,Mosquero Cardenal,16,0,7,8.8,False,False,Pyrocephalus rubinus_Vermilion Flycatcher,True,3,48,0,48
+222,A,Pyrope pyrope,Diucón,16,12,3,10.1,True,False,Pyrope pyrope_Fire-eyed Diucon,True,3,48,34,14
+223,A,Rallus antarcticus,Rascón Pidén,4,4,2,0.9,False,False,Rallus antarcticus_Austral Rail,True,3,12,10,2
+224,A,Rauenia bonariensis,Tangara Naranjera,35,1,15,28.5,False,False,Rauenia bonariensis_Blue-and-yellow Tanager,True,3,105,0,105
+225,A,Recurvirostra andina,Avoceta Andina,7,0,2,4.2,False,False,Recurvirostra andina_Andean Avocet,True,3,21,0,21
+226,B,Rhea pennata,Ñandú Petiso,2,1,2,0.6,False,False,,False,9,18,0,18
+227,A,Rhodopis vesper,Colibrí del Atacama,7,2,2,3.0,False,False,,False,3,21,0,21
+228,A,Rhopospina fruticeti,Yal Pechinegro,27,11,6,25.6,True,False,Rhopospina fruticeti_Mourning Sierra Finch,True,3,81,33,48
+229,A,Rollandia rolland,Zampullín Pimpollo,4,0,1,1.1,False,False,,False,3,12,0,12
+230,A,Rynchops niger,Rayador Americano,49,2,26,21.3,False,False,Rynchops niger_Black Skimmer,True,3,147,0,147
+231,A,Saltator aurantiirostris,Pepitero Piquigualdo,75,0,27,50.6,False,False,Saltator aurantiirostris_Golden-billed Saltator,True,3,125,0,125
+232,A,Sappho sparganurus,Colibrí Cometa,17,0,6,5.9,False,False,Sappho sparganurus_Red-tailed Comet,True,3,51,0,51
+233,A,Scelorchilus albicollis,Tapaculo Gorjiblanco,13,13,4,12.0,True,False,Scelorchilus albicollis_White-throated Tapaculo,True,3,39,39,0
+234,A,Scelorchilus rubecula,Tapaculo Chucao,49,32,12,24.2,True,True,Scelorchilus rubecula_Chucao Tapaculo,True,3,147,96,51
+235,A,Scytalopus fuscus,Churrín Sombrío,15,15,7,18.2,True,True,Scytalopus fuscus_Dusky Tapaculo,True,3,45,45,0
+236,A,Scytalopus magellanicus,Churrín Magallánico,28,17,11,13.6,True,False,Scytalopus magellanicus_Magellanic Tapaculo,True,3,84,51,33
+237,A,Sephanoides fernandensis,Colibrí de las Juan Fernández,11,11,2,3.7,False,False,,False,3,33,33,0
+238,A,Sephanoides sephaniodes,Colibrí Austral,19,16,7,16.2,True,True,Sephanoides sephaniodes_Green-backed Firecrown,True,3,57,48,9
+239,A,Sicalis auriventris,Chirigüe Grande,29,4,3,34.8,False,False,Sicalis auriventris_Greater Yellow-Finch,True,3,87,12,75
+240,A,Sicalis flaveola,Chirigüe Azafranado,144,3,73,99.1,False,False,Sicalis flaveola_Saffron Finch,True,3,56,9,47
+241,A,Sicalis lebruni,Chirigüe Austral,14,5,4,9.8,False,False,Sicalis lebruni_Patagonian Yellow-Finch,True,3,42,15,27
+242,A,Sicalis luteola,Chirigüe Sabanero,81,14,27,46.9,True,True,Sicalis luteola_Grassland Yellow-Finch,True,3,119,42,77
+243,A,Sicalis olivascens,Chirigüe Oliváceo,10,5,6,7.0,False,False,Sicalis olivascens_Greenish Yellow-Finch,True,3,30,15,15
+244,A,Sicalis raimondii,Chirigüe de Raimondi,3,2,2,2.4,False,False,,False,3,9,0,9
+245,A,Sicalis uropigyalis,Chirigüe Culigualdo,3,1,3,1.9,False,False,Sicalis uropygialis_Bright-rumped Yellow-Finch,True,3,9,0,9
+246,A,Spatula cyanoptera,Cerceta Colorada,9,0,4,5.6,False,False,Spatula cyanoptera_Cinnamon Teal,True,3,27,0,27
+247,A,Spatula platalea,Cuchara Argentino,5,1,3,1.2,False,False,Spatula platalea_Red Shoveler,True,3,15,0,15
+248,A,Spatula puna,Cerceta de la Puna,3,2,2,0.6,False,False,Spatula puna_Puna Teal,True,3,9,0,9
+249,A,Speculanas specularis,Ánade Anteojillo,3,2,3,2.0,False,False,,False,3,9,0,9
+250,B,Spheniscus humboldti,Pingüino de Humboldt,2,2,1,1.1,False,False,,False,9,18,0,18
+251,A,Spheniscus magellanicus,Pingüino Magallánico,5,0,1,12.3,False,False,Spheniscus magellanicus_Magellanic Penguin,True,3,15,0,15
+252,A,Spinus atratus,Jilguero Negro,5,1,4,4.5,False,False,Spinus atratus_Black Siskin,True,3,15,0,15
+253,A,Spinus barbatus,Jilguero Golinegro,17,8,9,14.2,True,True,Spinus barbatus_Black-chinned Siskin,True,3,51,24,27
+254,A,Spinus crassirostris,Jilguero Piquigrueso,6,3,3,7.3,False,False,Spinus crassirostris_Thick-billed Siskin,True,3,18,9,9
+255,A,Spinus magellanicus,Jilguero Encapuchado,53,4,22,46.4,False,False,Spinus magellanicus_Hooded Siskin,True,3,147,12,135
+256,B,Spinus uropygialis,Jilguero Cordillerano,1,1,1,1.0,False,False,,False,9,9,0,9
+257,A,Sporophila telasco,Semillero Gorjicastaño,14,2,7,12.1,False,False,Sporophila telasco_Chestnut-throated Seedeater,True,3,42,0,42
+258,A,Stercorarius chilensis,Págalo Chileno,3,0,2,0.6,False,False,,False,3,9,0,9
+259,A,Sterna hirundinacea,Charrán Sudamericano,10,1,4,5.4,False,False,Sterna hirundinacea_South American Tern,True,3,30,0,30
+260,A,Sterna trudeaui,Charrán Coroniblanco,4,1,2,2.8,False,False,Sterna trudeaui_Snowy-crowned Tern,True,3,12,0,12
+261,B,Sternula lorata,Charrancito Peruano,1,0,1,0.1,False,False,,False,9,9,0,9
+262,A,Strix rufipes,Cárabo Bataraz,16,13,10,18.9,True,True,Strix rufipes_Rufous-legged Owl,True,3,48,39,9
+263,A,Sula variegata,Piquero Peruano,3,3,2,0.6,False,False,,False,3,9,9,0
+264,A,Sylviorthorhynchus desmurii,Tijeral Colilargo,28,16,11,16.4,True,True,Sylviorthorhynchus desmursii_Des Murs's Wiretail,True,3,84,48,36
+265,A,Systellura decussata,Chotacabras Ñañarca Chico,4,1,3,3.3,False,False,Systellura decussata_Tschudi's Nightjar,True,3,12,0,12
+266,A,Systellura longirostris,Chotacabras Ñañarca Grande,70,9,35,44.7,True,False,Systellura longirostris_Band-winged Nightjar,True,3,130,27,103
+267,A,Tachuris rubrigastra,Sietecolores,21,10,5,6.9,False,False,Tachuris rubrigastra_Many-colored Rush Tyrant,True,3,63,29,34
+268,A,Tachycineta leucopyga,Golondrina Chilena,8,5,7,2.7,False,False,Tachycineta leucopyga_Chilean Swallow,True,3,24,15,9
+269,A,Tachyeres patachonicus,Quetro Volador,7,6,3,3.5,False,False,Tachyeres patachonicus_Flying Steamer-Duck,True,3,21,18,3
+270,A,Thalassarche melanophris,Albatros Ojeroso,20,0,4,22.4,False,False,Thalassarche melanophris_Black-browed Albatross,True,3,60,0,60
+271,A,Thalassarche salvini,Albatros de Salvin,3,1,2,0.4,False,False,,False,3,9,0,9
+272,A,Thalasseus elegans,Charrán Elegante,79,1,3,65.2,False,False,Thalasseus elegans_Elegant Tern,True,3,121,0,121
+273,A,Thaumastura cora,Colibrí Cora,4,3,3,2.0,False,False,,False,3,12,9,3
+274,A,Theristicus melanopis,Bandurria Austral,10,5,4,9.2,True,False,Theristicus melanopis_Black-faced Ibis,True,3,30,13,17
+275,A,Thinocorus orbignyianus,Agachona Mediana,8,1,3,7.1,False,False,Thinocorus orbignyianus_Gray-breasted Seedsnipe,True,3,24,0,24
+276,A,Thinocorus rumicivorus,Agachona Chica,4,2,2,2.5,False,False,Thinocorus rumicivorus_Least Seedsnipe,True,3,12,0,12
+277,A,Tinamotis pentlandii,Kiula Andina,4,2,2,1.8,False,False,Tinamotis pentlandii_Puna Tinamou,True,3,12,0,12
+278,A,Tringa flavipes,Archibebe Patigualdo Chico,152,4,41,54.9,False,False,Tringa flavipes_Lesser Yellowlegs,True,3,48,12,36
+279,A,Tringa melanoleuca,Archibebe Patigualdo Grande,141,3,60,51.0,True,False,Tringa melanoleuca_Greater Yellowlegs,True,3,59,9,50
+280,A,Troglodytes aedon,Chochín Criollo Sureño,100,24,79,89.9,True,True,Troglodytes aedon_House Wren,True,3,100,72,28
+281,A,Turdus chiguanco,Mirlo Chiguanco,68,2,16,46.4,False,False,Turdus chiguanco_Chiguanco Thrush,True,3,132,0,132
+282,A,Turdus falcklandii,Zorzal Patagón,89,85,5,161.6,True,True,Turdus falcklandii_Austral Thrush,True,3,111,111,0
+283,A,Tyto alba,Lechuza Común Americana,145,1,145,54.1,False,False,Tyto alba_Barn Owl,True,3,55,0,55
+284,A,Tyto furcata,Lechuza Común Americana,76,3,41,58.0,False,False,Tyto alba_Barn Owl,True,3,124,9,115
+285,A,Upucerthia dumetaria,Bandurrita Común,10,2,3,10.9,False,False,Upucerthia dumetaria_Scale-throated Earthcreeper,True,3,30,0,30
+286,A,Upucerthia saturatior,Bandurrita Saturada,7,6,4,6.0,True,True,Upucerthia saturatior_Patagonian Forest Earthcreeper,True,3,21,18,3
+287,A,Upucerthia validirostris,Bandurrita Ocrácea,4,1,2,7.3,False,False,Upucerthia validirostris_Buff-breasted Earthcreeper,True,3,12,0,12
+288,A,Vanellus chilensis,Avefría Tero,127,20,80,63.8,True,True,Vanellus chilensis_Southern Lapwing,True,3,73,59,14
+289,A,Vanellus resplendens,Avefría Andina,23,5,8,9.0,False,False,Vanellus resplendens_Andean Lapwing,True,3,69,15,54
+290,A,Veniliornis lignarius,Pico Bataraz Grande,16,8,6,6.6,True,False,Dryobates lignarius_Striped Woodpecker,True,3,48,24,24
+291,A,Volatinia jacarina,Semillero Volatinero,136,1,74,88.9,False,False,Volatinia jacarina_Blue-black Grassquit,True,3,64,0,64
+292,A,Vultur gryphus,Cóndor Andino,5,0,2,2.4,False,False,,False,3,15,0,15
+293,B,Xenospingus concolor,Yal Picofino,2,2,2,0.8,False,False,,False,9,18,0,18
+294,A,Zenaida auriculata,Zenaida Torcaza,35,2,15,18.2,False,False,Zenaida auriculata_Eared Dove,True,3,105,0,105
+295,A,Zenaida meloda,Zenaida Peruana,19,10,8,14.6,False,False,Zenaida meloda_West Peruvian Dove,True,3,57,30,27
+296,A,Zonotrichia capensis,Chingolo Común,123,27,99,91.7,True,True,Zonotrichia capensis_Rufous-collared Sparrow,True,3,77,77,0

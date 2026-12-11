@@ -1,7 +1,7 @@
 {
  "experimento": "M3",
  "variante": "M3",
- "fecha": "2026-11-29 00:30",
+ "fecha": "2026-11-29 19:47",
  "base": "BirdNET 2.4 (embeddings de 1024 del notebook 03)",
  "manifiesto": "manifest_descarga.csv (división 26 nov)",
  "datos_entrenamiento": "entrenamiento de Chile + sintéticos del notebook 08 (manifest_sinteticos.csv)",
